@@ -74,7 +74,7 @@ StatusColor get appColor => StatusColor(
   onSuccess: Color(0xFFFFFFFF),
 );
 
-    
+
 TextTheme _textTheme(ColorScheme colorScheme) {
   return TextTheme(
     displayLarge: TextStyle(

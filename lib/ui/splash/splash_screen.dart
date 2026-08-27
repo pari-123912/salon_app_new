@@ -24,7 +24,9 @@ class _Body extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final provider = context.read<SplashProvider>();
-    final isLoading = context.select<SplashProvider, bool>((value) => value.isLoading);
+    final isLoading = context.select<SplashProvider, bool>(
+      (value) => value.isLoading,
+    );
     final size = context.width * (180 / 400);
     return Stack(
       fit: StackFit.expand,
@@ -60,16 +62,24 @@ class _LogInView extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       height: 196,
-      margin: EdgeInsets.all(Spacing.small) + EdgeInsets.only(bottom: context.padding.bottom),
+      margin:
+          EdgeInsets.all(Spacing.small) +
+          EdgeInsets.only(bottom: context.padding.bottom),
       padding: EdgeInsets.all(Spacing.normal),
-      decoration: BoxDecoration(color: context.colorScheme.primaryContainer, borderRadius: ShapeBorderRadius.xLarge),
+      decoration: BoxDecoration(
+        color: context.colorScheme.primaryContainer,
+        borderRadius: ShapeBorderRadius.xLarge,
+      ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
           FilledButton(
             style: FilledButton.styleFrom(fixedSize: Size(context.width, 48)),
             onPressed: () {
-              context.navigator.pushNamedAndRemoveUntil(SignUpScreen.routeName, (route) => false);
+              context.navigator.pushNamedAndRemoveUntil(
+                SignUpScreen.routeName,
+                (route) => false,
+              );
             },
             child: Text(
               'Create Account',
@@ -85,11 +95,16 @@ class _LogInView extends StatelessWidget {
           OutlinedButton(
             style: OutlinedButton.styleFrom(
               side: BorderSide(color: context.colorScheme.primary),
-              shape: RoundedRectangleBorder(borderRadius: ShapeBorderRadius.medium),
+              shape: RoundedRectangleBorder(
+                borderRadius: ShapeBorderRadius.medium,
+              ),
               fixedSize: Size(context.width, 48),
             ),
             onPressed: () {
-              context.navigator.pushNamedAndRemoveUntil(SignInScreen.routeName, (route) => false);
+              context.navigator.pushNamedAndRemoveUntil(
+                SignInScreen.routeName,
+                (route) => false,
+              );
             },
             child: Text(
               'Log In',
@@ -103,7 +118,12 @@ class _LogInView extends StatelessWidget {
           ),
           Gap(Spacing.xLarge),
           TextButton(
-            onPressed: () {},
+            onPressed: () {
+              context.navigator.pushNamedAndRemoveUntil(
+                DashboardScreen.routeName,
+                (route) => false,
+              );
+            },
             child: Text(
               'Continue as Guest',
               style: context.textTheme.labelLarge?.copyWith(

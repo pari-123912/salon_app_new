@@ -42,7 +42,18 @@ class AppRoutes {
       case CreateEditProfileScreen.routeName:
         builder = CreateEditProfileScreen.builder;
         break;
-
+      case HomeScreen.routeName:
+        builder = HomeScreen.builder;
+        break;
+      case DashboardScreen.routeName:
+        builder = DashboardScreen.builder;
+        break;
+      case ServiceDetailScreen.routeName:
+        builder = ServiceDetailScreen.builder;
+        break;
+      case DiscoverScreen.routeName:
+        builder = DiscoverScreen.builder;
+        break;
       default:
         return null; // Return null if route is not found
     }

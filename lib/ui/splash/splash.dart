@@ -9,6 +9,7 @@ import 'package:salon_booking_app/resources/resources.dart';
 import 'package:salon_booking_app/ui/auth/sign_in/sign_in.dart';
 import 'package:salon_booking_app/ui/auth/sign_up/sign_up.dart';
 import 'package:salon_booking_app/ui/components/app_scaffold.dart';
+import 'package:salon_booking_app/ui/dashboard/dashboard.dart';
 
 part 'splash_screen.dart';
 part 'splash_provider.dart';

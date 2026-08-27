@@ -31,6 +31,12 @@ class $AssetsIconsGen {
 
   /// Directory path: assets/icons/auth
   $AssetsIconsAuthGen get auth => const $AssetsIconsAuthGen();
+
+  /// Directory path: assets/icons/discover
+  $AssetsIconsDiscoverGen get discover => const $AssetsIconsDiscoverGen();
+
+  /// Directory path: assets/icons/home
+  $AssetsIconsHomeGen get home => const $AssetsIconsHomeGen();
 }
 
 class $AssetsImagesGen {
@@ -118,6 +124,151 @@ class $AssetsIconsAuthGen {
     icSaloon,
     icVisibility,
     icVisibilityOff,
+  ];
+}
+
+class $AssetsIconsDiscoverGen {
+  const $AssetsIconsDiscoverGen();
+
+  /// File path: assets/icons/discover/ic_hair_service.svg
+  SvgGenImage get icHairService =>
+      const SvgGenImage('assets/icons/discover/ic_hair_service.svg');
+
+  /// List of all assets
+  List<SvgGenImage> get values => [icHairService];
+}
+
+class $AssetsIconsHomeGen {
+  const $AssetsIconsHomeGen();
+
+  /// File path: assets/icons/home/ic_booking.svg
+  SvgGenImage get icBooking =>
+      const SvgGenImage('assets/icons/home/ic_booking.svg');
+
+  /// File path: assets/icons/home/ic_booking_selected.svg
+  SvgGenImage get icBookingSelected =>
+      const SvgGenImage('assets/icons/home/ic_booking_selected.svg');
+
+  /// File path: assets/icons/home/ic_calendar.svg
+  SvgGenImage get icCalendar =>
+      const SvgGenImage('assets/icons/home/ic_calendar.svg');
+
+  /// File path: assets/icons/home/ic_clock.svg
+  SvgGenImage get icClock =>
+      const SvgGenImage('assets/icons/home/ic_clock.svg');
+
+  /// File path: assets/icons/home/ic_facial.svg
+  SvgGenImage get icFacial =>
+      const SvgGenImage('assets/icons/home/ic_facial.svg');
+
+  /// File path: assets/icons/home/ic_filter.svg
+  SvgGenImage get icFilter =>
+      const SvgGenImage('assets/icons/home/ic_filter.svg');
+
+  /// File path: assets/icons/home/ic_home.svg
+  SvgGenImage get icHome => const SvgGenImage('assets/icons/home/ic_home.svg');
+
+  /// File path: assets/icons/home/ic_home_selected.svg
+  SvgGenImage get icHomeSelected =>
+      const SvgGenImage('assets/icons/home/ic_home_selected.svg');
+
+  /// File path: assets/icons/home/ic_like.svg
+  SvgGenImage get icLike => const SvgGenImage('assets/icons/home/ic_like.svg');
+
+  /// File path: assets/icons/home/ic_loaction_smooth.svg
+  SvgGenImage get icLoactionSmooth =>
+      const SvgGenImage('assets/icons/home/ic_loaction_smooth.svg');
+
+  /// File path: assets/icons/home/ic_location.svg
+  SvgGenImage get icLocation =>
+      const SvgGenImage('assets/icons/home/ic_location.svg');
+
+  /// File path: assets/icons/home/ic_make_up_brush.svg
+  SvgGenImage get icMakeUpBrush =>
+      const SvgGenImage('assets/icons/home/ic_make_up_brush.svg');
+
+  /// File path: assets/icons/home/ic_manicure.svg
+  SvgGenImage get icManicure =>
+      const SvgGenImage('assets/icons/home/ic_manicure.svg');
+
+  /// File path: assets/icons/home/ic_map_pin.svg
+  SvgGenImage get icMapPin =>
+      const SvgGenImage('assets/icons/home/ic_map_pin.svg');
+
+  /// File path: assets/icons/home/ic_massage.svg
+  SvgGenImage get icMassage =>
+      const SvgGenImage('assets/icons/home/ic_massage.svg');
+
+  /// File path: assets/icons/home/ic_message.svg
+  SvgGenImage get icMessage =>
+      const SvgGenImage('assets/icons/home/ic_message.svg');
+
+  /// File path: assets/icons/home/ic_pedicure.svg
+  SvgGenImage get icPedicure =>
+      const SvgGenImage('assets/icons/home/ic_pedicure.svg');
+
+  /// File path: assets/icons/home/ic_profile.svg
+  SvgGenImage get icProfile =>
+      const SvgGenImage('assets/icons/home/ic_profile.svg');
+
+  /// File path: assets/icons/home/ic_profile_selected.svg
+  SvgGenImage get icProfileSelected =>
+      const SvgGenImage('assets/icons/home/ic_profile_selected.svg');
+
+  /// File path: assets/icons/home/ic_right_chevron.svg
+  SvgGenImage get icRightChevron =>
+      const SvgGenImage('assets/icons/home/ic_right_chevron.svg');
+
+  /// File path: assets/icons/home/ic_scissors.svg
+  SvgGenImage get icScissors =>
+      const SvgGenImage('assets/icons/home/ic_scissors.svg');
+
+  /// File path: assets/icons/home/ic_search.svg
+  SvgGenImage get icSearch =>
+      const SvgGenImage('assets/icons/home/ic_search.svg');
+
+  /// File path: assets/icons/home/ic_search_selected.svg
+  SvgGenImage get icSearchSelected =>
+      const SvgGenImage('assets/icons/home/ic_search_selected.svg');
+
+  /// File path: assets/icons/home/ic_sms.svg
+  SvgGenImage get icSms => const SvgGenImage('assets/icons/home/ic_sms.svg');
+
+  /// File path: assets/icons/home/ic_star.svg
+  SvgGenImage get icStar => const SvgGenImage('assets/icons/home/ic_star.svg');
+
+  /// File path: assets/icons/home/ic_waxing.svg
+  SvgGenImage get icWaxing =>
+      const SvgGenImage('assets/icons/home/ic_waxing.svg');
+
+  /// List of all assets
+  List<SvgGenImage> get values => [
+    icBooking,
+    icBookingSelected,
+    icCalendar,
+    icClock,
+    icFacial,
+    icFilter,
+    icHome,
+    icHomeSelected,
+    icLike,
+    icLoactionSmooth,
+    icLocation,
+    icMakeUpBrush,
+    icManicure,
+    icMapPin,
+    icMassage,
+    icMessage,
+    icPedicure,
+    icProfile,
+    icProfileSelected,
+    icRightChevron,
+    icScissors,
+    icSearch,
+    icSearchSelected,
+    icSms,
+    icStar,
+    icWaxing,
   ];
 }
 
