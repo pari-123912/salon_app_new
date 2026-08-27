@@ -1,0 +1,2444 @@
+{
+  "countries": [
+    {
+      "country_code": "AF",
+      "country_name": "Afghanistan",
+      "flag": "🇦🇫",
+      "dial_code": "93",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "AFN",
+      "currency_symbol": "؋"
+    },
+    {
+      "country_code": "AL",
+      "country_name": "Albania",
+      "flag": "🇦🇱",
+      "dial_code": "355",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ALL",
+      "currency_symbol": "L"
+    },
+    {
+      "country_code": "DZ",
+      "country_name": "Algeria",
+      "flag": "🇩🇿",
+      "dial_code": "213",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "DZD",
+      "currency_symbol": "د.ج"
+    },
+    {
+      "country_code": "AS",
+      "country_name": "American Samoa",
+      "flag": "🇦🇸",
+      "dial_code": "1684",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "AD",
+      "country_name": "Andorra",
+      "flag": "🇦🇩",
+      "dial_code": "376",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "AO",
+      "country_name": "Angola",
+      "flag": "🇦🇴",
+      "dial_code": "244",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "AOA",
+      "currency_symbol": "Kz"
+    },
+    {
+      "country_code": "AI",
+      "country_name": "Anguilla",
+      "flag": "🇦🇮",
+      "dial_code": "1264",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "AQ",
+      "country_name": "Antarctica",
+      "flag": "🇦🇶",
+      "dial_code": "672",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "AG",
+      "country_name": "Antigua and Barbuda",
+      "flag": "🇦🇬",
+      "dial_code": "1268",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "XCD$"
+    },
+    {
+      "country_code": "AR",
+      "country_name": "Argentina",
+      "flag": "🇦🇷",
+      "dial_code": "54",
+      "phone_min_len": 12,
+      "phone_max_len": 12,
+      "currency_code": "ARS",
+      "currency_symbol": "AR$"
+    },
+    {
+      "country_code": "AM",
+      "country_name": "Armenia",
+      "flag": "🇦🇲",
+      "dial_code": "374",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "AMD",
+      "currency_symbol": "֏"
+    },
+    {
+      "country_code": "AW",
+      "country_name": "Aruba",
+      "flag": "🇦🇼",
+      "dial_code": "297",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "AWG",
+      "currency_symbol": "ƒ"
+    },
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "flag": "🇦🇺",
+      "dial_code": "61",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "AUD",
+      "currency_symbol": "A$"
+    },
+    {
+      "country_code": "AT",
+      "country_name": "Austria",
+      "flag": "🇦🇹",
+      "dial_code": "43",
+      "phone_min_len": 13,
+      "phone_max_len": 13,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "AZ",
+      "country_name": "Azerbaijan",
+      "flag": "🇦🇿",
+      "dial_code": "994",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "AZN",
+      "currency_symbol": "₼"
+    },
+    {
+      "country_code": "BS",
+      "country_name": "Bahamas",
+      "flag": "🇧🇸",
+      "dial_code": "1242",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "BSD",
+      "currency_symbol": "B$"
+    },
+    {
+      "country_code": "BH",
+      "country_name": "Bahrain",
+      "flag": "🇧🇭",
+      "dial_code": "973",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "BHD",
+      "currency_symbol": ".د.ب"
+    },
+    {
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "flag": "🇧🇩",
+      "dial_code": "880",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "BDT",
+      "currency_symbol": "৳"
+    },
+    {
+      "country_code": "BB",
+      "country_name": "Barbados",
+      "flag": "🇧🇧",
+      "dial_code": "1246",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "BBD",
+      "currency_symbol": "Bds$"
+    },
+    {
+      "country_code": "BY",
+      "country_name": "Belarus",
+      "flag": "🇧🇾",
+      "dial_code": "375",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "BYN",
+      "currency_symbol": "Br"
+    },
+    {
+      "country_code": "BE",
+      "country_name": "Belgium",
+      "flag": "🇧🇪",
+      "dial_code": "32",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "BZ",
+      "country_name": "Belize",
+      "flag": "🇧🇿",
+      "dial_code": "501",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "BZD",
+      "currency_symbol": "BZ$"
+    },
+    {
+      "country_code": "BJ",
+      "country_name": "Benin",
+      "flag": "🇧🇯",
+      "dial_code": "229",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "BM",
+      "country_name": "Bermuda",
+      "flag": "🇧🇲",
+      "dial_code": "1441",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "BMD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "BT",
+      "country_name": "Bhutan",
+      "flag": "🇧🇹",
+      "dial_code": "975",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "BTN",
+      "currency_symbol": "Nu."
+    },
+    {
+      "country_code": "BO",
+      "country_name": "Bolivia",
+      "flag": "🇧🇴",
+      "dial_code": "591",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "BOB",
+      "currency_symbol": "Bs."
+    },
+    {
+      "country_code": "BA",
+      "country_name": "Bosnia and Herzegovina",
+      "flag": "🇧🇦",
+      "dial_code": "387",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "BAM",
+      "currency_symbol": "KM"
+    },
+    {
+      "country_code": "BW",
+      "country_name": "Botswana",
+      "flag": "🇧🇼",
+      "dial_code": "267",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "BWP",
+      "currency_symbol": "P"
+    },
+    {
+      "country_code": "BV",
+      "country_name": "Bouvet Island",
+      "flag": "🇧🇻",
+      "dial_code": "47",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "NOK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "BR",
+      "country_name": "Brazil",
+      "flag": "🇧🇷",
+      "dial_code": "55",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "BRL",
+      "currency_symbol": "R$"
+    },
+    {
+      "country_code": "IO",
+      "country_name": "British Indian Ocean Territory",
+      "flag": "🇮🇴",
+      "dial_code": "246",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "BN",
+      "country_name": "Brunei",
+      "flag": "🇧🇳",
+      "dial_code": "673",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "BND",
+      "currency_symbol": "B$"
+    },
+    {
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "flag": "🇧🇬",
+      "dial_code": "359",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "BGN",
+      "currency_symbol": "лв"
+    },
+    {
+      "country_code": "BF",
+      "country_name": "Burkina Faso",
+      "flag": "🇧🇫",
+      "dial_code": "226",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "BI",
+      "country_name": "Burundi",
+      "flag": "🇧🇮",
+      "dial_code": "257",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "BIF",
+      "currency_symbol": "FBu"
+    },
+    {
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "flag": "🇰🇭",
+      "dial_code": "855",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "KHR",
+      "currency_symbol": "៛"
+    },
+    {
+      "country_code": "CM",
+      "country_name": "Cameroon",
+      "flag": "🇨🇲",
+      "dial_code": "237",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "XAF",
+      "currency_symbol": "FCFA"
+    },
+    {
+      "country_code": "CA",
+      "country_name": "Canada",
+      "flag": "🇨🇦",
+      "dial_code": "1",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "CAD",
+      "currency_symbol": "C$"
+    },
+    {
+      "country_code": "CV",
+      "country_name": "Cape Verde",
+      "flag": "🇨🇻",
+      "dial_code": "+238",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "CVE",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "KY",
+      "country_name": "Cayman Islands",
+      "flag": "🇰🇾",
+      "dial_code": "345",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "KYD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "CF",
+      "country_name": "Central African Republic",
+      "flag": "🇨🇫",
+      "dial_code": "236",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "XAF",
+      "currency_symbol": "FCFA"
+    },
+    {
+      "country_code": "TD",
+      "country_name": "Chad",
+      "flag": "🇹🇩",
+      "dial_code": "235",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XAF",
+      "currency_symbol": "FCFA"
+    },
+    {
+      "country_code": "CL",
+      "country_name": "Chile",
+      "flag": "🇨🇱",
+      "dial_code": "56",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "CLP",
+      "currency_symbol": "CL$"
+    },
+    {
+      "country_code": "CN",
+      "country_name": "China",
+      "flag": "🇨🇳",
+      "dial_code": "86",
+      "phone_min_len": 11,
+      "phone_max_len": 12,
+      "currency_code": "CNY",
+      "currency_symbol": "¥"
+    },
+    {
+      "country_code": "CX",
+      "country_name": "Christmas Island",
+      "flag": "🇨🇽",
+      "dial_code": "61",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "AUD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "CC",
+      "country_name": "Cocos (Keeling) Islands",
+      "flag": "🇨🇨",
+      "dial_code": "61",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "AUD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "CO",
+      "country_name": "Colombia",
+      "flag": "🇨🇴",
+      "dial_code": "57",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "COP",
+      "currency_symbol": "CO$"
+    },
+    {
+      "country_code": "KM",
+      "country_name": "Comoros",
+      "flag": "🇰🇲",
+      "dial_code": "269",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "KMF",
+      "currency_symbol": "CF"
+    },
+    {
+      "country_code": "CG",
+      "country_name": "Congo",
+      "flag": "🇨🇬",
+      "dial_code": "242",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XAF",
+      "currency_symbol": "₣"
+    },
+    {
+      "country_code": "CK",
+      "country_name": "Cook Islands",
+      "flag": "🇨🇰",
+      "dial_code": "682",
+      "phone_min_len": 5,
+      "phone_max_len": 5,
+      "currency_code": "NZD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "CR",
+      "country_name": "Costa Rica",
+      "flag": "🇨🇷",
+      "dial_code": "506",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "CRC",
+      "currency_symbol": "₡"
+    },
+    {
+      "country_code": "HR",
+      "country_name": "Croatia",
+      "flag": "🇭🇷",
+      "dial_code": "385",
+      "phone_min_len": 12,
+      "phone_max_len": 12,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "CU",
+      "country_name": "Cuba",
+      "flag": "🇨🇺",
+      "dial_code": "53",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "CUP",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "CY",
+      "country_name": "Cyprus",
+      "flag": "🇨🇾",
+      "dial_code": "357",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "CZ",
+      "country_name": "Czech Republic",
+      "flag": "🇨🇿",
+      "dial_code": "420",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "CZK",
+      "currency_symbol": "Kč"
+    },
+    {
+      "country_code": "CD",
+      "country_name": "Democratic Republic of the Congo",
+      "flag": "🇨🇩",
+      "dial_code": "243",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "CDF",
+      "currency_symbol": "FC"
+    },
+    {
+      "country_code": "DK",
+      "country_name": "Denmark",
+      "flag": "🇩🇰",
+      "dial_code": "45",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "DKK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "DJ",
+      "country_name": "Djibouti",
+      "flag": "🇩🇯",
+      "dial_code": "253",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "DJF",
+      "currency_symbol": "Fdj"
+    },
+    {
+      "country_code": "DM",
+      "country_name": "Dominica",
+      "flag": "🇩🇲",
+      "dial_code": "1767",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "XCD$"
+    },
+    {
+      "country_code": "DO",
+      "country_name": "Dominican Republic",
+      "flag": "🇩🇴",
+      "dial_code": "1",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "DOP",
+      "currency_symbol": "RD$"
+    },
+    {
+      "country_code": "TL",
+      "country_name": "East Timor",
+      "flag": "🇹🇱",
+      "dial_code": "670",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "EC",
+      "country_name": "Ecuador",
+      "flag": "🇪🇨",
+      "dial_code": "593",
+      "phone_min_len": 8,
+      "phone_max_len": 9,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "EG",
+      "country_name": "Egypt",
+      "flag": "🇪🇬",
+      "dial_code": "20",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "EGP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "SV",
+      "country_name": "El Salvador",
+      "flag": "🇸🇻",
+      "dial_code": "503",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "GQ",
+      "country_name": "Equatorial Guinea",
+      "flag": "🇬🇶",
+      "dial_code": "240",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "XAF",
+      "currency_symbol": "FCFA"
+    },
+    {
+      "country_code": "ER",
+      "country_name": "Eritrea",
+      "flag": "🇪🇷",
+      "dial_code": "291",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "ERN",
+      "currency_symbol": "Nfk"
+    },
+    {
+      "country_code": "EE",
+      "country_name": "Estonia",
+      "flag": "🇪🇪",
+      "dial_code": "372",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "SZ",
+      "country_name": "Eswatini",
+      "flag": "🇸🇿",
+      "dial_code": "268",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "SZL",
+      "currency_symbol": "E"
+    },
+    {
+      "country_code": "ET",
+      "country_name": "Ethiopia",
+      "flag": "🇪🇹",
+      "dial_code": "251",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ETB",
+      "currency_symbol": "Br"
+    },
+    {
+      "country_code": "FK",
+      "country_name": "Falkland Islands (Malvinas)",
+      "flag": "🇫🇰",
+      "dial_code": "500",
+      "phone_min_len": 5,
+      "phone_max_len": 5,
+      "currency_code": "FKP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "FO",
+      "country_name": "Faroe Islands",
+      "flag": "🇫🇴",
+      "dial_code": "298",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "DKK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "FJ",
+      "country_name": "Fiji",
+      "flag": "🇫🇯",
+      "dial_code": "679",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "FJD",
+      "currency_symbol": "FJ$"
+    },
+    {
+      "country_code": "FI",
+      "country_name": "Finland",
+      "flag": "🇫🇮",
+      "dial_code": "358",
+      "phone_min_len": 12,
+      "phone_max_len": 12,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "FR",
+      "country_name": "France",
+      "flag": "🇫🇷",
+      "dial_code": "33",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "GF",
+      "country_name": "French Guiana",
+      "flag": "🇬🇫",
+      "dial_code": "594",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "PF",
+      "country_name": "French Polynesia",
+      "flag": "🇵🇫",
+      "dial_code": "689",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "XPF",
+      "currency_symbol": "₣"
+    },
+    {
+      "country_code": "TF",
+      "country_name": "French Southern Territories",
+      "flag": "🇹🇫",
+      "dial_code": "262",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "GA",
+      "country_name": "Gabon",
+      "flag": "🇬🇦",
+      "dial_code": "241",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "XAF",
+      "currency_symbol": "FCFA"
+    },
+    {
+      "country_code": "GM",
+      "country_name": "Gambia",
+      "flag": "🇬🇲",
+      "dial_code": "220",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "GMD",
+      "currency_symbol": "D"
+    },
+    {
+      "country_code": "GE",
+      "country_name": "Georgia",
+      "flag": "🇬🇪",
+      "dial_code": "995",
+      "phone_min_len": 8,
+      "phone_max_len": 9,
+      "currency_code": "GEL",
+      "currency_symbol": "₾"
+    },
+    {
+      "country_code": "DE",
+      "country_name": "Germany",
+      "flag": "🇩🇪",
+      "dial_code": "49",
+      "phone_min_len": 9,
+      "phone_max_len": 13,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "GH",
+      "country_name": "Ghana",
+      "flag": "🇬🇭",
+      "dial_code": "233",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "GHS",
+      "currency_symbol": "₵"
+    },
+    {
+      "country_code": "GI",
+      "country_name": "Gibraltar",
+      "flag": "🇬🇮",
+      "dial_code": "350",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "GIP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "GR",
+      "country_name": "Greece",
+      "flag": "🇬🇷",
+      "dial_code": "30",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "GL",
+      "country_name": "Greenland",
+      "flag": "🇬🇱",
+      "dial_code": "299",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "DKK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "GD",
+      "country_name": "Grenada",
+      "flag": "🇬🇩",
+      "dial_code": "1473",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "XCD$"
+    },
+    {
+      "country_code": "GP",
+      "country_name": "Guadeloupe",
+      "flag": "🇬🇵",
+      "dial_code": "590",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "GU",
+      "country_name": "Guam",
+      "flag": "🇬🇺",
+      "dial_code": "1671",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "GT",
+      "country_name": "Guatemala",
+      "flag": "🇬🇹",
+      "dial_code": "502",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "GTQ",
+      "currency_symbol": "Q"
+    },
+    {
+      "country_code": "GG",
+      "country_name": "Guernsey",
+      "flag": "🇬🇬",
+      "dial_code": "44",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "GBP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "GN",
+      "country_name": "Guinea",
+      "flag": "🇬🇳",
+      "dial_code": "224",
+      "phone_min_len": 8,
+      "phone_max_len": 9,
+      "currency_code": "GNF",
+      "currency_symbol": "FG"
+    },
+    {
+      "country_code": "GW",
+      "country_name": "Guinea-Bissau",
+      "flag": "🇬🇼",
+      "dial_code": "245",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "GY",
+      "country_name": "Guyana",
+      "flag": "🇬🇾",
+      "dial_code": "592",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "GYD",
+      "currency_symbol": "GY$"
+    },
+    {
+      "country_code": "HT",
+      "country_name": "Haiti",
+      "flag": "🇭🇹",
+      "dial_code": "509",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "HTG",
+      "currency_symbol": "G"
+    },
+    {
+      "country_code": "HM",
+      "country_name": "Heard Island and Mcdonald Islands",
+      "flag": "🇭🇲",
+      "dial_code": "672",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "AUD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "HN",
+      "country_name": "Honduras",
+      "flag": "🇭🇳",
+      "dial_code": "504",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "HNL",
+      "currency_symbol": "L"
+    },
+    {
+      "country_code": "HK",
+      "country_name": "Hong Kong",
+      "flag": "🇭🇰",
+      "dial_code": "852",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "HKD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "HU",
+      "country_name": "Hungary",
+      "flag": "🇭🇺",
+      "dial_code": "36",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "HUF",
+      "currency_symbol": "Ft"
+    },
+    {
+      "country_code": "IS",
+      "country_name": "Iceland",
+      "flag": "🇮🇸",
+      "dial_code": "354",
+      "phone_min_len": 7,
+      "phone_max_len": 9,
+      "currency_code": "ISK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "IN",
+      "country_name": "India",
+      "flag": "🇮🇳",
+      "dial_code": "91",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "INR",
+      "currency_symbol": "₹"
+    },
+    {
+      "country_code": "ID",
+      "country_name": "Indonesia",
+      "flag": "🇮🇩",
+      "dial_code": "62",
+      "phone_min_len": 10,
+      "phone_max_len": 13,
+      "currency_code": "IDR",
+      "currency_symbol": "Rp"
+    },
+    {
+      "country_code": "IR",
+      "country_name": "Iran",
+      "flag": "🇮🇷",
+      "dial_code": "98",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "IRR",
+      "currency_symbol": "﷼"
+    },
+    {
+      "country_code": "IQ",
+      "country_name": "Iraq",
+      "flag": "🇮🇶",
+      "dial_code": "964",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "IQD",
+      "currency_symbol": "ع.د"
+    },
+    {
+      "country_code": "IE",
+      "country_name": "Ireland",
+      "flag": "🇮🇪",
+      "dial_code": "353",
+      "phone_min_len": 7,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "IM",
+      "country_name": "Isle of Man",
+      "flag": "🇮🇲",
+      "dial_code": "44",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "GBP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "IL",
+      "country_name": "Israel",
+      "flag": "🇮🇱",
+      "dial_code": "972",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ILS",
+      "currency_symbol": "₪"
+    },
+    {
+      "country_code": "IT",
+      "country_name": "Italy",
+      "flag": "🇮🇹",
+      "dial_code": "41",
+      "phone_min_len": 13,
+      "phone_max_len": 13,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "CI",
+      "country_name": "Ivory Coast",
+      "flag": "🇨🇮",
+      "dial_code": "225",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "JM",
+      "country_name": "Jamaica",
+      "flag": "🇯🇲",
+      "dial_code": "1876",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "JMD",
+      "currency_symbol": "J$"
+    },
+    {
+      "country_code": "JP",
+      "country_name": "Japan",
+      "flag": "🇯🇵",
+      "dial_code": "81",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "JPY",
+      "currency_symbol": "¥"
+    },
+    {
+      "country_code": "JE",
+      "country_name": "Jersey",
+      "flag": "🇯🇪",
+      "dial_code": "44",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "GBP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "JO",
+      "country_name": "Jordan",
+      "flag": "🇯🇴",
+      "dial_code": "962",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "JOD",
+      "currency_symbol": "JD"
+    },
+    {
+      "country_code": "KZ",
+      "country_name": "Kazakhstan",
+      "flag": "🇰🇿",
+      "dial_code": "7",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "KZT",
+      "currency_symbol": "₸"
+    },
+    {
+      "country_code": "KE",
+      "country_name": "Kenya",
+      "flag": "🇰🇪",
+      "dial_code": "254",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "KES",
+      "currency_symbol": "KSh"
+    },
+    {
+      "country_code": "KI",
+      "country_name": "Kiribati",
+      "flag": "🇰🇮",
+      "dial_code": "686",
+      "phone_min_len": 5,
+      "phone_max_len": 5,
+      "currency_code": "AUD",
+      "currency_symbol": "A$"
+    },
+    {
+      "country_code": "KW",
+      "country_name": "Kuwait",
+      "flag": "🇰🇼",
+      "dial_code": "965",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "KWD",
+      "currency_symbol": "د.ك"
+    },
+    {
+      "country_code": "KG",
+      "country_name": "Kyrgyzstan",
+      "flag": "🇰🇬",
+      "dial_code": "996",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "KGS",
+      "currency_symbol": "с"
+    },
+    {
+      "country_code": "LA",
+      "country_name": "Laos",
+      "flag": "🇱🇦",
+      "dial_code": "856",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "LAK",
+      "currency_symbol": "₭"
+    },
+    {
+      "country_code": "LV",
+      "country_name": "Latvia",
+      "flag": "🇱🇻",
+      "dial_code": "371",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "LB",
+      "country_name": "Lebanon",
+      "flag": "🇱🇧",
+      "dial_code": "961",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "LBP",
+      "currency_symbol": "ل.ل"
+    },
+    {
+      "country_code": "LS",
+      "country_name": "Lesotho",
+      "flag": "🇱🇸",
+      "dial_code": "266",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "LSL",
+      "currency_symbol": "L"
+    },
+    {
+      "country_code": "LR",
+      "country_name": "Liberia",
+      "flag": "🇱🇷",
+      "dial_code": "231",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "LRD",
+      "currency_symbol": "L$"
+    },
+    {
+      "country_code": "LY",
+      "country_name": "Libya",
+      "flag": "🇱🇾",
+      "dial_code": "218",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "LYD",
+      "currency_symbol": "ل.د"
+    },
+    {
+      "country_code": "LI",
+      "country_name": "Liechtenstein",
+      "flag": "🇱🇮",
+      "dial_code": "423",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "CHF",
+      "currency_symbol": "CHF"
+    },
+    {
+      "country_code": "LT",
+      "country_name": "Lithuania",
+      "flag": "🇱🇹",
+      "dial_code": "370",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "LU",
+      "country_name": "Luxembourg",
+      "flag": "🇱🇺",
+      "dial_code": "352",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "MO",
+      "country_name": "Macao",
+      "flag": "🇲🇴",
+      "dial_code": "853",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "MOP",
+      "currency_symbol": "MOP$"
+    },
+    {
+      "country_code": "MG",
+      "country_name": "Madagascar",
+      "flag": "🇲🇬",
+      "dial_code": "261",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "MGA",
+      "currency_symbol": "Ar"
+    },
+    {
+      "country_code": "MW",
+      "country_name": "Malawi",
+      "flag": "🇲🇼",
+      "dial_code": "265",
+      "phone_min_len": 7,
+      "phone_max_len": 9,
+      "currency_code": "MWK",
+      "currency_symbol": "MK"
+    },
+    {
+      "country_code": "MY",
+      "country_name": "Malaysia",
+      "flag": "🇲🇾",
+      "dial_code": "60",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "MYR",
+      "currency_symbol": "RM"
+    },
+    {
+      "country_code": "MV",
+      "country_name": "Maldives",
+      "flag": "🇲🇻",
+      "dial_code": "960",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "MVR",
+      "currency_symbol": "Rf"
+    },
+    {
+      "country_code": "ML",
+      "country_name": "Mali",
+      "flag": "🇲🇱",
+      "dial_code": "223",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "MT",
+      "country_name": "Malta",
+      "flag": "🇲🇹",
+      "dial_code": "356",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "MH",
+      "country_name": "Marshall Islands",
+      "flag": "🇲🇭",
+      "dial_code": "692",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "MQ",
+      "country_name": "Martinique",
+      "flag": "🇲🇶",
+      "dial_code": "596",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "MR",
+      "country_name": "Mauritania",
+      "flag": "🇲🇷",
+      "dial_code": "222",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "MRU",
+      "currency_symbol": "UM"
+    },
+    {
+      "country_code": "MU",
+      "country_name": "Mauritius",
+      "flag": "🇲🇺",
+      "dial_code": "230",
+      "phone_min_len": 7,
+      "phone_max_len": 8,
+      "currency_code": "MUR",
+      "currency_symbol": "₨"
+    },
+    {
+      "country_code": "YT",
+      "country_name": "Mayotte",
+      "flag": "🇾🇹",
+      "dial_code": "262",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "MX",
+      "country_name": "Mexico",
+      "flag": "🇲🇽",
+      "dial_code": "52",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "MXN",
+      "currency_symbol": "MX$"
+    },
+    {
+      "country_code": "FM",
+      "country_name": "Micronesia",
+      "flag": "🇫🇲",
+      "dial_code": "691",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "MD",
+      "country_name": "Moldova",
+      "flag": "🇲🇩",
+      "dial_code": "373",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "MDL",
+      "currency_symbol": "L"
+    },
+    {
+      "country_code": "MC",
+      "country_name": "Monaco",
+      "flag": "🇲🇨",
+      "dial_code": "377",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "MN",
+      "country_name": "Mongolia",
+      "flag": "🇲🇳",
+      "dial_code": "976",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "MNT",
+      "currency_symbol": "₮"
+    },
+    {
+      "country_code": "ME",
+      "country_name": "Montenegro",
+      "flag": "🇲🇪",
+      "dial_code": "382",
+      "phone_min_len": 12,
+      "phone_max_len": 12,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "MS",
+      "country_name": "Montserrat",
+      "flag": "🇲🇸",
+      "dial_code": "1664",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "MA",
+      "country_name": "Morocco",
+      "flag": "🇲🇦",
+      "dial_code": "212",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "MAD",
+      "currency_symbol": "د.م."
+    },
+    {
+      "country_code": "MZ",
+      "country_name": "Mozambique",
+      "flag": "🇲🇿",
+      "dial_code": "258",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "MZN",
+      "currency_symbol": "MT"
+    },
+    {
+      "country_code": "MM",
+      "country_name": "Myanmar",
+      "flag": "🇲🇲",
+      "dial_code": "95",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "MMK",
+      "currency_symbol": "K"
+    },
+    {
+      "country_code": "NA",
+      "country_name": "Namibia",
+      "flag": "🇳🇦",
+      "dial_code": "264",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "NAD",
+      "currency_symbol": "N$"
+    },
+    {
+      "country_code": "NR",
+      "country_name": "Nauru",
+      "flag": "🇳🇷",
+      "dial_code": "674",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "AUD",
+      "currency_symbol": "A$"
+    },
+    {
+      "country_code": "NP",
+      "country_name": "Nepal",
+      "flag": "🇳🇵",
+      "dial_code": "977",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "NPR",
+      "currency_symbol": "₨"
+    },
+    {
+      "country_code": "NL",
+      "country_name": "Netherlands",
+      "flag": "🇳🇱",
+      "dial_code": "31",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "NC",
+      "country_name": "New Caledonia",
+      "flag": "🇳🇨",
+      "dial_code": "687",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "XPF",
+      "currency_symbol": "₣"
+    },
+    {
+      "country_code": "NZ",
+      "country_name": "New Zealand",
+      "flag": "🇳🇿",
+      "dial_code": "64",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "NZD",
+      "currency_symbol": "NZ$"
+    },
+    {
+      "country_code": "NI",
+      "country_name": "Nicaragua",
+      "flag": "🇳🇮",
+      "dial_code": "505",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "NIO",
+      "currency_symbol": "C$"
+    },
+    {
+      "country_code": "NE",
+      "country_name": "Niger",
+      "flag": "🇳🇪",
+      "dial_code": "227",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "NG",
+      "country_name": "Nigeria",
+      "flag": "🇳🇬",
+      "dial_code": "234",
+      "phone_min_len": 10,
+      "phone_max_len": 11,
+      "currency_code": "NGN",
+      "currency_symbol": "₦"
+    },
+    {
+      "country_code": "NU",
+      "country_name": "Niue",
+      "flag": "🇳🇺",
+      "dial_code": "683",
+      "phone_min_len": 4,
+      "phone_max_len": 4,
+      "currency_code": "NZD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "NF",
+      "country_name": "Norfolk Island",
+      "flag": "🇳🇫",
+      "dial_code": "672",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "AUD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "KP",
+      "country_name": "North Korea",
+      "flag": "🇰🇵",
+      "dial_code": "850",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "KPW",
+      "currency_symbol": "₩"
+    },
+    {
+      "country_code": "MK",
+      "country_name": "North Macedonia",
+      "flag": "🇲🇰",
+      "dial_code": "389",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "MKD",
+      "currency_symbol": "ден"
+    },
+    {
+      "country_code": "MP",
+      "country_name": "Northern Mariana Islands",
+      "flag": "🇲🇵",
+      "dial_code": "1670",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "NO",
+      "country_name": "Norway",
+      "flag": "🇳🇴",
+      "dial_code": "47",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "NOK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "OM",
+      "country_name": "Oman",
+      "flag": "🇴🇲",
+      "dial_code": "968",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "OMR",
+      "currency_symbol": "ر.ع."
+    },
+    {
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "flag": "🇵🇰",
+      "dial_code": "92",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "PKR",
+      "currency_symbol": "₨"
+    },
+    {
+      "country_code": "PW",
+      "country_name": "Palau",
+      "flag": "🇵🇼",
+      "dial_code": "680",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "PS",
+      "country_name": "Palestinian Territory, Occupied",
+      "flag": "🇵🇸",
+      "dial_code": "970",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ILS",
+      "currency_symbol": "₪"
+    },
+    {
+      "country_code": "PA",
+      "country_name": "Panama",
+      "flag": "🇵🇦",
+      "dial_code": "507",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "PAB",
+      "currency_symbol": "B/."
+    },
+    {
+      "country_code": "PG",
+      "country_name": "Papua New Guinea",
+      "flag": "🇵🇬",
+      "dial_code": "675",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "PGK",
+      "currency_symbol": "K"
+    },
+    {
+      "country_code": "PY",
+      "country_name": "Paraguay",
+      "flag": "🇵🇾",
+      "dial_code": "595",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "PYG",
+      "currency_symbol": "₲"
+    },
+    {
+      "country_code": "PE",
+      "country_name": "Peru",
+      "flag": "🇵🇪",
+      "dial_code": "51",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "PEN",
+      "currency_symbol": "S/"
+    },
+    {
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "flag": "🇵🇭",
+      "dial_code": "63",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "PHP",
+      "currency_symbol": "₱"
+    },
+    {
+      "country_code": "PN",
+      "country_name": "Pitcairn",
+      "flag": "🇵🇳",
+      "dial_code": "64",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "NZD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "PL",
+      "country_name": "Poland",
+      "flag": "🇵🇱",
+      "dial_code": "48",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "PLN",
+      "currency_symbol": "zł"
+    },
+    {
+      "country_code": "PT",
+      "country_name": "Portugal",
+      "flag": "🇵🇹",
+      "dial_code": "351",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "PR",
+      "country_name": "Puerto Rico",
+      "flag": "🇵🇷",
+      "dial_code": "1939",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "QA",
+      "country_name": "Qatar",
+      "flag": "🇶🇦",
+      "dial_code": "974",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "QAR",
+      "currency_symbol": "ر.ق"
+    },
+    {
+      "country_code": "RE",
+      "country_name": "Reunion",
+      "flag": "🇷🇪",
+      "dial_code": "262",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "RO",
+      "country_name": "Romania",
+      "flag": "🇷🇴",
+      "dial_code": "40",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "RON",
+      "currency_symbol": "lei"
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "flag": "🇷🇺",
+      "dial_code": "7",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "RUB",
+      "currency_symbol": "₽"
+    },
+    {
+      "country_code": "RW",
+      "country_name": "Rwanda",
+      "flag": "🇷🇼",
+      "dial_code": "250",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "RWF",
+      "currency_symbol": "FRw"
+    },
+    {
+      "country_code": "BL",
+      "country_name": "Saint Barthelemy",
+      "flag": "🇧🇱",
+      "dial_code": "590",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "SH",
+      "country_name": "Saint Helena, Ascension and Tristan Da Cunha",
+      "flag": "🇸🇭",
+      "dial_code": "290",
+      "phone_min_len": 4,
+      "phone_max_len": 4,
+      "currency_code": "SHP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "KN",
+      "country_name": "Saint Kitts and Nevis",
+      "flag": "🇰🇳",
+      "dial_code": "1869",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "XCD$"
+    },
+    {
+      "country_code": "LC",
+      "country_name": "Saint Lucia",
+      "flag": "🇱🇨",
+      "dial_code": "1758",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "XCD$"
+    },
+    {
+      "country_code": "MF",
+      "country_name": "Saint Martin",
+      "flag": "🇲🇫",
+      "dial_code": "590",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "PM",
+      "country_name": "Saint Pierre and Miquelon",
+      "flag": "🇵🇲",
+      "dial_code": "508",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "VC",
+      "country_name": "Saint Vincent and the Grenadines",
+      "flag": "🇻🇨",
+      "dial_code": "1784",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "XCD",
+      "currency_symbol": "XCD$"
+    },
+    {
+      "country_code": "WS",
+      "country_name": "Samoa",
+      "flag": "🇼🇸",
+      "dial_code": "685",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "WST",
+      "currency_symbol": "WS$"
+    },
+    {
+      "country_code": "SM",
+      "country_name": "San Marino",
+      "flag": "🇸🇲",
+      "dial_code": "378",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "ST",
+      "country_name": "Sao Tome and Principe",
+      "flag": "🇸🇹",
+      "dial_code": "239",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "STN",
+      "currency_symbol": "Db"
+    },
+    {
+      "country_code": "SA",
+      "country_name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "dial_code": "966",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "SAR",
+      "currency_symbol": "ر.س"
+    },
+    {
+      "country_code": "SN",
+      "country_name": "Senegal",
+      "flag": "🇸🇳",
+      "dial_code": "221",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "RS",
+      "country_name": "Serbia",
+      "flag": "🇷🇸",
+      "dial_code": "381",
+      "phone_min_len": 12,
+      "phone_max_len": 12,
+      "currency_code": "RSD",
+      "currency_symbol": "дин"
+    },
+    {
+      "country_code": "SC",
+      "country_name": "Seychelles",
+      "flag": "🇸🇨",
+      "dial_code": "248",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "SCR",
+      "currency_symbol": "₨"
+    },
+    {
+      "country_code": "SL",
+      "country_name": "Sierra Leone",
+      "flag": "🇸🇱",
+      "dial_code": "232",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "SLL",
+      "currency_symbol": "Le"
+    },
+    {
+      "country_code": "SG",
+      "country_name": "Singapore",
+      "flag": "🇸🇬",
+      "dial_code": "65",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "SGD",
+      "currency_symbol": "S$"
+    },
+    {
+      "country_code": "SK",
+      "country_name": "Slovakia",
+      "flag": "🇸🇰",
+      "dial_code": "421",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "SI",
+      "country_name": "Slovenia",
+      "flag": "🇸🇮",
+      "dial_code": "386",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "SB",
+      "country_name": "Solomon Islands",
+      "flag": "🇸🇧",
+      "dial_code": "677",
+      "phone_min_len": 5,
+      "phone_max_len": 5,
+      "currency_code": "SBD",
+      "currency_symbol": "SI$"
+    },
+    {
+      "country_code": "SO",
+      "country_name": "Somalia",
+      "flag": "🇸🇴",
+      "dial_code": "252",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "SOS",
+      "currency_symbol": "Sh"
+    },
+    {
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "flag": "🇿🇦",
+      "dial_code": "27",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ZAR",
+      "currency_symbol": "R"
+    },
+    {
+      "country_code": "GS",
+      "country_name": "South Georgia and the South Sandwich Islands",
+      "flag": "🇬🇸",
+      "dial_code": "500",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "GBP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "KR",
+      "country_name": "South Korea",
+      "flag": "🇰🇷",
+      "dial_code": "82",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "KRW",
+      "currency_symbol": "₩"
+    },
+    {
+      "country_code": "SS",
+      "country_name": "South Sudan",
+      "flag": "🇸🇸",
+      "dial_code": "211",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "SSP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "ES",
+      "country_name": "Spain",
+      "flag": "🇪🇸",
+      "dial_code": "34",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "LK",
+      "country_name": "Sri Lanka",
+      "flag": "🇱🇰",
+      "dial_code": "94",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "LKR",
+      "currency_symbol": "₨"
+    },
+    {
+      "country_code": "SD",
+      "country_name": "Sudan",
+      "flag": "🇸🇩",
+      "dial_code": "249",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "SDG",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "SR",
+      "country_name": "Suriname",
+      "flag": "🇸🇷",
+      "dial_code": "597",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "SRD",
+      "currency_symbol": "SR$"
+    },
+    {
+      "country_code": "SJ",
+      "country_name": "Svalbard and Jan Mayen",
+      "flag": "🇸🇯",
+      "dial_code": "47",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "NOK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "flag": "🇸🇪",
+      "dial_code": "46",
+      "phone_min_len": 7,
+      "phone_max_len": 13,
+      "currency_code": "SEK",
+      "currency_symbol": "kr"
+    },
+    {
+      "country_code": "CH",
+      "country_name": "Switzerland",
+      "flag": "🇨🇭",
+      "dial_code": "41",
+      "phone_min_len": 9,
+      "phone_max_len": 12,
+      "currency_code": "CHF",
+      "currency_symbol": "CHF"
+    },
+    {
+      "country_code": "SY",
+      "country_name": "Syria",
+      "flag": "🇸🇾",
+      "dial_code": "963",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "SYP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "flag": "🇹🇼",
+      "dial_code": "886",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "TWD",
+      "currency_symbol": "NT$"
+    },
+    {
+      "country_code": "TJ",
+      "country_name": "Tajikistan",
+      "flag": "🇹🇯",
+      "dial_code": "992",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "TJS",
+      "currency_symbol": "SM"
+    },
+    {
+      "country_code": "TZ",
+      "country_name": "Tanzania",
+      "flag": "🇹🇿",
+      "dial_code": "255",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "TZS",
+      "currency_symbol": "TSh"
+    },
+    {
+      "country_code": "TH",
+      "country_name": "Thailand",
+      "flag": "🇹🇭",
+      "dial_code": "66",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "THB",
+      "currency_symbol": "฿"
+    },
+    {
+      "country_code": "TG",
+      "country_name": "Togo",
+      "flag": "🇹🇬",
+      "dial_code": "228",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "XOF",
+      "currency_symbol": "CFA"
+    },
+    {
+      "country_code": "TK",
+      "country_name": "Tokelau",
+      "flag": "🇹🇰",
+      "dial_code": "690",
+      "phone_min_len": 4,
+      "phone_max_len": 4,
+      "currency_code": "NZD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "TO",
+      "country_name": "Tonga",
+      "flag": "🇹🇴",
+      "dial_code": "676",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "TOP",
+      "currency_symbol": "T$"
+    },
+    {
+      "country_code": "TT",
+      "country_name": "Trinidad and Tobago",
+      "flag": "🇹🇹",
+      "dial_code": "1868",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "TTD",
+      "currency_symbol": "TT$"
+    },
+    {
+      "country_code": "TN",
+      "country_name": "Tunisia",
+      "flag": "🇹🇳",
+      "dial_code": "216",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "TND",
+      "currency_symbol": "د.ت"
+    },
+    {
+      "country_code": "TR",
+      "country_name": "Turkey",
+      "flag": "🇹🇷",
+      "dial_code": "90",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "TRY",
+      "currency_symbol": "₺"
+    },
+    {
+      "country_code": "TM",
+      "country_name": "Turkmenistan",
+      "flag": "🇹🇲",
+      "dial_code": "993",
+      "phone_min_len": 8,
+      "phone_max_len": 8,
+      "currency_code": "TMT",
+      "currency_symbol": "m"
+    },
+    {
+      "country_code": "TC",
+      "country_name": "Turks and Caicos Islands",
+      "flag": "🇹🇨",
+      "dial_code": "1649",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "TV",
+      "country_name": "Tuvalu",
+      "flag": "🇹🇻",
+      "dial_code": "688",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "AUD",
+      "currency_symbol": "A$"
+    },
+    {
+      "country_code": "UG",
+      "country_name": "Uganda",
+      "flag": "🇺🇬",
+      "dial_code": "256",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "UGX",
+      "currency_symbol": "USh"
+    },
+    {
+      "country_code": "UA",
+      "country_name": "Ukraine",
+      "flag": "🇺🇦",
+      "dial_code": "380",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "UAH",
+      "currency_symbol": "₴"
+    },
+    {
+      "country_code": "AE",
+      "country_name": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "dial_code": "971",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "AED",
+      "currency_symbol": "د.إ"
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "flag": "🇬🇧",
+      "dial_code": "44",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "GBP",
+      "currency_symbol": "£"
+    },
+    {
+      "country_code": "US",
+      "country_name": "United States",
+      "flag": "🇺🇸",
+      "dial_code": "1",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "UY",
+      "country_name": "Uruguay",
+      "flag": "🇺🇾",
+      "dial_code": "598",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "UYU",
+      "currency_symbol": "$U"
+    },
+    {
+      "country_code": "UZ",
+      "country_name": "Uzbekistan",
+      "flag": "🇺🇿",
+      "dial_code": "998",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "UZS",
+      "currency_symbol": "сўм"
+    },
+    {
+      "country_code": "VU",
+      "country_name": "Vanuatu",
+      "flag": "🇻🇺",
+      "dial_code": "678",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "VUV",
+      "currency_symbol": "VT"
+    },
+    {
+      "country_code": "VA",
+      "country_name": "Vatican City",
+      "flag": "🇻🇦",
+      "dial_code": "379",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    },
+    {
+      "country_code": "VE",
+      "country_name": "Venezuela",
+      "flag": "🇻🇪",
+      "dial_code": "58",
+      "phone_min_len": 10,
+      "phone_max_len": 10,
+      "currency_code": "VES",
+      "currency_symbol": "Bs"
+    },
+    {
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "flag": "🇻🇳",
+      "dial_code": "84",
+      "phone_min_len": 11,
+      "phone_max_len": 11,
+      "currency_code": "VND",
+      "currency_symbol": "₫"
+    },
+    {
+      "country_code": "VG",
+      "country_name": "Virgin Islands, British",
+      "flag": "🇻🇬",
+      "dial_code": "1284",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "VI",
+      "country_name": "Virgin Islands, U.S.",
+      "flag": "🇻🇮",
+      "dial_code": "1340",
+      "phone_min_len": 7,
+      "phone_max_len": 7,
+      "currency_code": "USD",
+      "currency_symbol": "$"
+    },
+    {
+      "country_code": "WF",
+      "country_name": "Wallis and Futuna",
+      "flag": "🇼🇫",
+      "dial_code": "681",
+      "phone_min_len": 6,
+      "phone_max_len": 6,
+      "currency_code": "XPF",
+      "currency_symbol": "₣"
+    },
+    {
+      "country_code": "YE",
+      "country_name": "Yemen",
+      "flag": "🇾🇪",
+      "dial_code": "967",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "YER",
+      "currency_symbol": "﷼"
+    },
+    {
+      "country_code": "ZM",
+      "country_name": "Zambia",
+      "flag": "🇿🇲",
+      "dial_code": "260",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ZMW",
+      "currency_symbol": "ZK"
+    },
+    {
+      "country_code": "ZW",
+      "country_name": "Zimbabwe",
+      "flag": "🇿🇼",
+      "dial_code": "263",
+      "phone_min_len": 9,
+      "phone_max_len": 9,
+      "currency_code": "ZWL",
+      "currency_symbol": "Z$"
+    },
+    {
+      "country_code": "AX",
+      "country_name": "Åland Islands",
+      "flag": "🇦🇽",
+      "dial_code": "358",
+      "phone_min_len": 15,
+      "phone_max_len": 15,
+      "currency_code": "EUR",
+      "currency_symbol": "€"
+    }
+  ]
+}

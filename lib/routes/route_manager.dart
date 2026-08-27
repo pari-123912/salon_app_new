@@ -1,0 +1,55 @@
+part of 'routes.dart';
+
+final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
+
+class AppRoutes {
+  String get initRoute => SplashScreen.routeName;
+
+  Route<dynamic>? onGenerateRoute(RouteSettings settings) {
+    debugPrint("Current Route :  ${settings.name}");
+    if (!["/", SplashScreen.routeName].contains(settings.name)) {
+    }
+    if (_authRoutes.containsKey(settings.name)) {
+      return MaterialPageRoute(
+        builder: _authRoutes[settings.name]!,
+        settings: settings,
+      );
+    }
+    return _mainRoutes(settings);
+  }
+
+  Map<String, WidgetBuilder> get _authRoutes {
+    return {
+      SplashScreen.routeName: SplashScreen.builder,
+      SignUpScreen.routeName: SignUpScreen.builder,
+      VerifyOtpScreen.routeName:VerifyOtpScreen.builder,
+      SignInScreen.routeName:SignInScreen.builder,
+      ForgotPasswordScreen.routeName:ForgotPasswordScreen.builder,
+      ResetPasswordScreen.routeName:ResetPasswordScreen.builder
+    };
+  }
+
+  Route<dynamic>? _mainRoutes(RouteSettings settings) {
+    WidgetBuilder? builder;
+
+    switch (settings.name) {
+      case SplashScreen.routeName:
+        builder = SplashScreen.builder;
+        break;
+      case RoleSelectionScreen.routeName:
+        builder = RoleSelectionScreen.builder;
+        break;
+      case CreateEditProfileScreen.routeName:
+        builder = CreateEditProfileScreen.builder;
+        break;
+
+      default:
+        return null; // Return null if route is not found
+    }
+
+    return MaterialPageRoute(
+      builder: (context) => builder!(context),
+      settings: settings,
+    );
+  }
+}
