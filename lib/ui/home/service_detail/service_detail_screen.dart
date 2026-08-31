@@ -35,7 +35,13 @@ class _Body extends StatelessWidget {
         vertical: Spacing.large,
       ),
       child: Column(
-        children: [_SearchBar(), Gap(Spacing.medium), _ServiceTabBar()],
+        children: [
+          _SearchBar(),
+          Gap(Spacing.medium),
+          Expanded(
+            child: _ServiceTabBar(),
+          ),
+        ],
       ),
     );
   }

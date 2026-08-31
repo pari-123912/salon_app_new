@@ -37,9 +37,7 @@ class _Body extends StatelessWidget {
           children: [
             _SearchBar(),
             Gap(Spacing.medium),
-            Expanded(
-              child: _DiscoverTabBar(),
-            ),
+            _DiscoverTabBar(),
           ],
         ),
       ),

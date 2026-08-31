@@ -8,6 +8,7 @@ class _ServiceCategory extends StatelessWidget {
     return Column(
       children: [
         Row(
+          mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
             _ServiceCategoryCell(
               icon: Assets.icons.home.icScissors.svg(),
@@ -30,6 +31,7 @@ class _ServiceCategory extends StatelessWidget {
         ),
         Gap(Spacing.normal),
         Row(
+          mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
             _ServiceCategoryCell(
               icon: Assets.icons.home.icWaxing.svg(),
