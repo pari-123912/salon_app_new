@@ -21,6 +21,7 @@ class DiscoverScreen extends StatelessWidget {
   }
 }
 
+
 class _Body extends StatelessWidget {
   const _Body({super.key});
 
@@ -37,7 +38,10 @@ class _Body extends StatelessWidget {
           children: [
             _SearchBar(),
             Gap(Spacing.medium),
-            _DiscoverTabBar(),
+
+            Expanded(
+              child: _DiscoverTabBar(),
+            ),
           ],
         ),
       ),

@@ -1,0 +1,25 @@
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
+import 'package:gap/gap.dart';
+import 'package:provider/provider.dart';
+import 'package:salon_booking_app/components/animated_tab_bar.dart';
+import 'package:salon_booking_app/components/components.dart';
+import 'package:salon_booking_app/core/core.dart';
+import 'package:salon_booking_app/generated/assets.gen.dart';
+import 'package:salon_booking_app/generated/fonts.gen.dart';
+import 'package:salon_booking_app/resources/resources.dart';
+import 'package:salon_booking_app/ui/components/app_scaffold.dart';
+import 'package:salon_booking_app/ui/components/service_category_cell.dart';
+import 'package:salon_booking_app/ui/components/title_row.dart';
+import 'package:salon_booking_app/utils/network_image_builder.dart' show NetworkImageBuilder;
+
+part 'salon_detail_screen.dart';
+part 'salon_detail_provider.dart';
+part 'components/reviews_card.dart';
+part 'components/review_list.dart';
+part 'components/salon_service.dart';
+part 'components/reviews.dart';
+part 'components/salons.dart';
+part 'components/salon_image_cell.dart';
+part 'components/salon_info.dart';
+part 'components/bottom_navigation_bar.dart';

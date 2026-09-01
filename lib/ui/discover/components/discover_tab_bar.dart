@@ -34,7 +34,6 @@ class _DiscoverTabBar extends StatelessWidget {
         ),
 
         Gap(Spacing.medium),
-
         Expanded(child: TabBarView(children: [_Salons(), _Services()])),
       ],
     );

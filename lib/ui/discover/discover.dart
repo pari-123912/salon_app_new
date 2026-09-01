@@ -15,6 +15,8 @@ import 'package:salon_booking_app/ui/components/title_row.dart';
 import 'package:salon_booking_app/utils/common_button.dart';
 import 'package:salon_booking_app/utils/permission/enums.dart';
 
+import '../../components/show_app_modal.dart';
+
 part 'discover_provider.dart';
 part 'discover_screen.dart';
 part 'components/search_bar.dart';
