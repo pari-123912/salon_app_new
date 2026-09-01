@@ -4,7 +4,7 @@ class _FilterBottomNavigationBar {
   static Future<T?> show<T>({required BuildContext context}) {
     return showAppModal<T>(
       context: context,
-      child: (context) => _FilterBottomSheet(),
+      child: (context) =>  _FilterBottomSheet(),
     );
   }
 }
@@ -17,8 +17,18 @@ class _FilterBottomSheet extends StatefulWidget {
 }
 
 class _FilterBottomSheetState extends State<_FilterBottomSheet> {
-  FilterSort selectedSort = FilterSort.lowToHigh;
-  double selectedRating = 4;
+  final ValueNotifier<FilterSort> selectedSort = ValueNotifier(
+    FilterSort.lowToHigh,
+  );
+
+  final ValueNotifier<double> selectedRating = ValueNotifier(4);
+
+  @override
+  void dispose() {
+    selectedSort.dispose();
+    selectedRating.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -60,30 +70,31 @@ class _FilterBottomSheetState extends State<_FilterBottomSheet> {
 
               Gap(Spacing.medium),
 
-              Row(
-                children: [
-                  _SortButton(
-                    title: "Low to High",
-                    isSelected: selectedSort == FilterSort.lowToHigh,
-                    onTap: () {
-                      setState(() {
-                        selectedSort = FilterSort.lowToHigh;
-                      });
-                    },
-                  ),
+              ValueListenableBuilder<FilterSort>(
+                valueListenable: selectedSort,
+                builder: (context, sort, child) {
+                  return Row(
+                    children: [
+                      _SortButton(
+                        title: "Low to High",
+                        isSelected: sort == FilterSort.lowToHigh,
+                        onTap: () {
+                          selectedSort.value = FilterSort.lowToHigh;
+                        },
+                      ),
 
-                  Gap(Spacing.small),
+                      Gap(Spacing.small),
 
-                  _SortButton(
-                    title: "High to Low",
-                    isSelected: selectedSort == FilterSort.highToLow,
-                    onTap: () {
-                      setState(() {
-                        selectedSort = FilterSort.highToLow;
-                      });
-                    },
-                  ),
-                ],
+                      _SortButton(
+                        title: "High to Low",
+                        isSelected: sort == FilterSort.highToLow,
+                        onTap: () {
+                          selectedSort.value = FilterSort.highToLow;
+                        },
+                      ),
+                    ],
+                  );
+                },
               ),
 
               Gap(Spacing.normal),
@@ -102,98 +113,116 @@ class _FilterBottomSheetState extends State<_FilterBottomSheet> {
 
               Gap(Spacing.medium),
 
-              Column(
-                children: [
-                  Slider(
-                    min: 1,
-                    max: 5,
-                    divisions: 4,
-                    padding: EdgeInsets.zero,
-                    value: selectedRating,
-                    onChanged: (value) {
-                      setState(() {
-                        selectedRating = value;
-                      });
-                    },
-                  ),
+              ValueListenableBuilder<double>(
+                valueListenable: selectedRating,
+                builder: (context, rating, child) {
+                  return Column(
+                    children: [
+                      Slider(
+                        min: 1,
+                        max: 5,
+                        divisions: 4,
+                        padding: EdgeInsets.zero,
+                        value: rating,
+                        onChanged: (value) {
+                          selectedRating.value = value;
+                        },
+                      ),
 
-                  Gap(Spacing.large),
+                      Gap(Spacing.large),
 
-                  Padding(
-                    padding: EdgeInsets.symmetric(horizontal: Spacing.small),
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: List.generate(5, (index) {
-                        final value = index + 1;
+                      Padding(
+                        padding: EdgeInsets.symmetric(
+                          horizontal: Spacing.small,
+                        ),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: List.generate(5, (index) {
+                            final value = index + 1;
 
-                        return Text(
-                          value.toString(),
-                          style: context.textTheme.labelSmall?.copyWith(
-                            color: selectedRating == value
-                                ? context.colorScheme.primary
-                                : context.colorScheme.onSurfaceVariant,
-                            fontWeight: selectedRating == value
-                                ? FontWeight.w700
-                                : FontWeight.w400,
-                          ),
-                        );
-                      }),
-                    ),
-                  ),
-                ],
+                            return Text(
+                              value.toString(),
+                              style: context.textTheme.labelSmall?.copyWith(
+                                color: rating == value
+                                    ? context.colorScheme.primary
+                                    : context.colorScheme.onSurfaceVariant,
+                                fontWeight: rating == value
+                                    ? FontWeight.w700
+                                    : FontWeight.w400,
+                              ),
+                            );
+                          }),
+                        ),
+                      ),
+                    ],
+                  );
+                },
               ),
             ],
           ),
         ),
 
-        Container(
-          padding: EdgeInsets.all(Spacing.normal),
-          color: context.colorScheme.surface,
-          child: Row(
-            children: [
-              Expanded(
-                child: FilledButton(
-                  style: FilledButton.styleFrom(
-                    backgroundColor: context.colorScheme.secondary,
-                  ),
-                  onPressed: () {
-                    setState(() {
-                      selectedSort = FilterSort.lowToHigh;
-                      selectedRating = 1;
-                    });
-                  },
-                  child: Text(
-                    "Reset",
-                    style: context.textTheme.titleLarge?.copyWith(
-                      color: context.colorScheme.primary,
-                      fontWeight: FontWeight.w500,
-                      fontFamily: FontFamily.figtree,
+        Padding(
+          padding: EdgeInsets.only(
+            bottom: context.padding.bottom + Spacing.large,
+          ),
+          child: Container(
+            padding: EdgeInsets.all(Spacing.normal),
+            color: context.colorScheme.surface,
+            child: Row(
+              children: [
+                Expanded(
+                  child: FilledButton(
+                    style: FilledButton.styleFrom(
+                      backgroundColor: context.colorScheme.secondary,
+                    ),
+                    onPressed: () {
+                      selectedSort.value = FilterSort.lowToHigh;
+                      selectedRating.value = 1;
+                    },
+                    child: Text(
+                      "Reset",
+                      style: context.textTheme.titleLarge?.copyWith(
+                        color: context.colorScheme.primary,
+                        fontWeight: FontWeight.w500,
+                        fontFamily: FontFamily.figtree,
+                      ),
                     ),
                   ),
                 ),
-              ),
 
-              Gap(Spacing.small),
+                Gap(Spacing.small),
 
-              Expanded(
-                child: FilledButton(
-                  onPressed: () {
-                    context.navigator.pop((
-                      sort: selectedSort,
-                      rating: selectedRating,
-                    ));
-                  },
-                  child: Text(
-                    "Apply",
-                    style: context.textTheme.titleLarge?.copyWith(
-                      color: context.colorScheme.onPrimary,
-                      fontWeight: FontWeight.w500,
-                      fontFamily: FontFamily.figtree,
-                    ),
+                Expanded(
+                  child: ValueListenableBuilder<FilterSort>(
+                    valueListenable: selectedSort,
+                    builder: (context, sort, child) {
+                      return ValueListenableBuilder<double>(
+                        valueListenable: selectedRating,
+                        builder: (context, rating, child) {
+                          return FilledButton(
+                            onPressed: () {
+                              context.navigator.pop((
+                                sort: sort,
+                                rating: rating,
+                              ));
+                            },
+                            child: Text(
+                              "Apply",
+                              style: context.textTheme.titleLarge?.copyWith(
+                                color: context.colorScheme.onPrimary,
+                                fontWeight: FontWeight.w500,
+                                fontFamily: FontFamily.figtree,
+                              ),
+                            ),
+                          );
+                        },
+                      );
+                    },
                   ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ],
