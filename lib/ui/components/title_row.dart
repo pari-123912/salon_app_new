@@ -7,12 +7,13 @@ class TitleRow extends StatelessWidget {
   final String title;
   final Widget trailingWidget;
   final VoidCallback? onTap;
+  final TextStyle? textStyle;
 
   const TitleRow({
     super.key,
     required this.title,
     this.onTap,
-    required this.trailingWidget,
+    required this.trailingWidget, this.textStyle,
   });
 
   @override
@@ -22,7 +23,7 @@ class TitleRow extends StatelessWidget {
         Expanded(
           child: Text(
             title,
-            style: context.textTheme.titleLarge?.copyWith(
+            style: textStyle?? context.textTheme.titleLarge?.copyWith(
               color: context.colorScheme.onSurface,
             ),
           ),

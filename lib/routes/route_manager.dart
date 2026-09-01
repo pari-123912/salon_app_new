@@ -54,8 +54,11 @@ class AppRoutes {
       case DiscoverScreen.routeName:
         builder = DiscoverScreen.builder;
         break;
+      case SalonDetailScreen.routeName:
+        builder = SalonDetailScreen.builder;
+        break;
       default:
-        return null; // Return null if route is not found
+        return null;
     }
 
     return MaterialPageRoute(

@@ -92,6 +92,7 @@ flutter:
     - assets/icons/auth/
     - assets/icons/home/
     - assets/icons/discover/
+    - assets/icons/salon_detail/
     - assets/json/
 
   fonts:

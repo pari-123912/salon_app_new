@@ -9,6 +9,7 @@ import 'package:salon_booking_app/ui/create_edit_profile/create_edit_profile.dar
 import 'package:salon_booking_app/ui/dashboard/dashboard.dart';
 import 'package:salon_booking_app/ui/discover/discover.dart';
 import 'package:salon_booking_app/ui/home/home/home.dart';
+import 'package:salon_booking_app/ui/home/salon_detail/salon_detail.dart';
 import 'package:salon_booking_app/ui/home/service_detail/service_detail.dart';
 import 'package:salon_booking_app/ui/splash/splash.dart';
 

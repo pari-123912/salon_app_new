@@ -55,6 +55,7 @@ ColorScheme get _colorScheme =>
       error: Color(0xffffb4ab),
       onError: Color(0xff690005),
       errorContainer: Color(0xffDC2626),
+      onSecondaryFixed: Color(0xFF7B6D7E),
       onErrorContainer: Color(0xffffdad6),
       surface: Color(0xFFFBF4EE),
       onSurface: Color(0xFF000000),

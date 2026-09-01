@@ -37,6 +37,10 @@ class $AssetsIconsGen {
 
   /// Directory path: assets/icons/home
   $AssetsIconsHomeGen get home => const $AssetsIconsHomeGen();
+
+  /// Directory path: assets/icons/salon_detail
+  $AssetsIconsSalonDetailGen get salonDetail =>
+      const $AssetsIconsSalonDetailGen();
 }
 
 class $AssetsImagesGen {
@@ -149,6 +153,10 @@ class $AssetsIconsHomeGen {
   SvgGenImage get icBookingSelected =>
       const SvgGenImage('assets/icons/home/ic_booking_selected.svg');
 
+  /// File path: assets/icons/home/ic_bridal_frame.svg
+  SvgGenImage get icBridalFrame =>
+      const SvgGenImage('assets/icons/home/ic_bridal_frame.svg');
+
   /// File path: assets/icons/home/ic_calendar.svg
   SvgGenImage get icCalendar =>
       const SvgGenImage('assets/icons/home/ic_calendar.svg');
@@ -199,6 +207,10 @@ class $AssetsIconsHomeGen {
   SvgGenImage get icMassage =>
       const SvgGenImage('assets/icons/home/ic_massage.svg');
 
+  /// File path: assets/icons/home/ic_massage_primary.svg
+  SvgGenImage get icMassagePrimary =>
+      const SvgGenImage('assets/icons/home/ic_massage_primary.svg');
+
   /// File path: assets/icons/home/ic_message.svg
   SvgGenImage get icMessage =>
       const SvgGenImage('assets/icons/home/ic_message.svg');
@@ -245,6 +257,7 @@ class $AssetsIconsHomeGen {
   List<SvgGenImage> get values => [
     icBooking,
     icBookingSelected,
+    icBridalFrame,
     icCalendar,
     icClock,
     icFacial,
@@ -258,6 +271,7 @@ class $AssetsIconsHomeGen {
     icManicure,
     icMapPin,
     icMassage,
+    icMassagePrimary,
     icMessage,
     icPedicure,
     icProfile,
@@ -270,6 +284,17 @@ class $AssetsIconsHomeGen {
     icStar,
     icWaxing,
   ];
+}
+
+class $AssetsIconsSalonDetailGen {
+  const $AssetsIconsSalonDetailGen();
+
+  /// File path: assets/icons/salon_detail/ic_share.svg
+  SvgGenImage get icShare =>
+      const SvgGenImage('assets/icons/salon_detail/ic_share.svg');
+
+  /// List of all assets
+  List<SvgGenImage> get values => [icShare];
 }
 
 abstract final class Assets {
