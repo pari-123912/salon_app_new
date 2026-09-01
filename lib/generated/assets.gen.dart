@@ -41,6 +41,9 @@ class $AssetsIconsGen {
   /// Directory path: assets/icons/salon_detail
   $AssetsIconsSalonDetailGen get salonDetail =>
       const $AssetsIconsSalonDetailGen();
+
+  /// Directory path: assets/icons/salon_flow
+  $AssetsIconsSalonFlowGen get salonFlow => const $AssetsIconsSalonFlowGen();
 }
 
 class $AssetsImagesGen {
@@ -295,6 +298,100 @@ class $AssetsIconsSalonDetailGen {
 
   /// List of all assets
   List<SvgGenImage> get values => [icShare];
+}
+
+class $AssetsIconsSalonFlowGen {
+  const $AssetsIconsSalonFlowGen();
+
+  /// Directory path: assets/icons/salon_flow/salon_calendar
+  $AssetsIconsSalonFlowSalonCalendarGen get salonCalendar =>
+      const $AssetsIconsSalonFlowSalonCalendarGen();
+
+  /// Directory path: assets/icons/salon_flow/salon_dashboard
+  $AssetsIconsSalonFlowSalonDashboardGen get salonDashboard =>
+      const $AssetsIconsSalonFlowSalonDashboardGen();
+
+  /// Directory path: assets/icons/salon_flow/salon_home
+  $AssetsIconsSalonFlowSalonHomeGen get salonHome =>
+      const $AssetsIconsSalonFlowSalonHomeGen();
+}
+
+class $AssetsIconsSalonFlowSalonCalendarGen {
+  const $AssetsIconsSalonFlowSalonCalendarGen();
+
+  /// File path: assets/icons/salon_flow/salon_calendar/ic_radio.svg
+  SvgGenImage get icRadio =>
+      const SvgGenImage('assets/icons/salon_flow/salon_calendar/ic_radio.svg');
+
+  /// File path: assets/icons/salon_flow/salon_calendar/ic_radio_button_selected.svg
+  SvgGenImage get icRadioButtonSelected => const SvgGenImage(
+    'assets/icons/salon_flow/salon_calendar/ic_radio_button_selected.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_calendar/ic_selected_slot.svg
+  SvgGenImage get icSelectedSlot => const SvgGenImage(
+    'assets/icons/salon_flow/salon_calendar/ic_selected_slot.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_calendar/ic_warning.svg
+  SvgGenImage get icWarning => const SvgGenImage(
+    'assets/icons/salon_flow/salon_calendar/ic_warning.svg',
+  );
+
+  /// List of all assets
+  List<SvgGenImage> get values => [
+    icRadio,
+    icRadioButtonSelected,
+    icSelectedSlot,
+    icWarning,
+  ];
+}
+
+class $AssetsIconsSalonFlowSalonDashboardGen {
+  const $AssetsIconsSalonFlowSalonDashboardGen();
+
+  /// File path: assets/icons/salon_flow/salon_dashboard/ic_calendar_plus.svg
+  SvgGenImage get icCalendarPlus => const SvgGenImage(
+    'assets/icons/salon_flow/salon_dashboard/ic_calendar_plus.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_dashboard/ic_calendar_selected.svg
+  SvgGenImage get icCalendarSelected => const SvgGenImage(
+    'assets/icons/salon_flow/salon_dashboard/ic_calendar_selected.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_dashboard/ic_magnifying_glass.svg
+  SvgGenImage get icMagnifyingGlass => const SvgGenImage(
+    'assets/icons/salon_flow/salon_dashboard/ic_magnifying_glass.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_dashboard/ic_magnifying_glass_selected.svg
+  SvgGenImage get icMagnifyingGlassSelected => const SvgGenImage(
+    'assets/icons/salon_flow/salon_dashboard/ic_magnifying_glass_selected.svg',
+  );
+
+  /// List of all assets
+  List<SvgGenImage> get values => [
+    icCalendarPlus,
+    icCalendarSelected,
+    icMagnifyingGlass,
+    icMagnifyingGlassSelected,
+  ];
+}
+
+class $AssetsIconsSalonFlowSalonHomeGen {
+  const $AssetsIconsSalonFlowSalonHomeGen();
+
+  /// File path: assets/icons/salon_flow/salon_home/ic_bell.svg
+  SvgGenImage get icBell =>
+      const SvgGenImage('assets/icons/salon_flow/salon_home/ic_bell.svg');
+
+  /// File path: assets/icons/salon_flow/salon_home/ic_watch.svg
+  SvgGenImage get icWatch =>
+      const SvgGenImage('assets/icons/salon_flow/salon_home/ic_watch.svg');
+
+  /// List of all assets
+  List<SvgGenImage> get values => [icBell, icWatch];
 }
 
 abstract final class Assets {

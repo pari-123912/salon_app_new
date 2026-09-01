@@ -120,7 +120,7 @@ class _LogInView extends StatelessWidget {
           TextButton(
             onPressed: () {
               context.navigator.pushNamedAndRemoveUntil(
-                DashboardScreen.routeName,
+                SalonDashboardScreen.routeName,
                 (route) => false,
               );
             },

@@ -59,6 +59,7 @@ ColorScheme get _colorScheme =>
       onErrorContainer: Color(0xffffdad6),
       surface: Color(0xFFFBF4EE),
       onSurface: Color(0xFF000000),
+      inverseSurface: Color(0xFFF5F5F0),
       onSurfaceVariant: Color(0xFF5C4E5F),
       outline: Color(0xFFE7E3E8),
       outlineVariant: Color(0xFFF7ECF2),

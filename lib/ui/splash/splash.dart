@@ -10,6 +10,7 @@ import 'package:salon_booking_app/ui/auth/sign_in/sign_in.dart';
 import 'package:salon_booking_app/ui/auth/sign_up/sign_up.dart';
 import 'package:salon_booking_app/ui/components/app_scaffold.dart';
 import 'package:salon_booking_app/ui/dashboard/dashboard.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_dashboard/salon_dashboard.dart';
 
 part 'splash_screen.dart';
 part 'splash_provider.dart';

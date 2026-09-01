@@ -11,6 +11,10 @@ import 'package:salon_booking_app/ui/discover/discover.dart';
 import 'package:salon_booking_app/ui/home/home/home.dart';
 import 'package:salon_booking_app/ui/home/salon_detail/salon_detail.dart';
 import 'package:salon_booking_app/ui/home/service_detail/service_detail.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_calendar/salon_calendar/salon_calendar.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_dashboard/salon_dashboard.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_home/salon_home/salon_home.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_home/working_hours/working_hours.dart';
 import 'package:salon_booking_app/ui/splash/splash.dart';
 
 part 'route_manager.dart';

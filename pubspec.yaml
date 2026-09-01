@@ -36,6 +36,7 @@ dependencies:
   image_picker: ^1.2.3
   permission_handler: ^12.0.2
   file_picker: ^12.0.0
+  table_calendar: ^3.2.0
 
 
 
@@ -93,6 +94,9 @@ flutter:
     - assets/icons/home/
     - assets/icons/discover/
     - assets/icons/salon_detail/
+    - assets/icons/salon_flow/salon_dashboard/
+    - assets/icons/salon_flow/salon_home/
+    - assets/icons/salon_flow/salon_calendar/
     - assets/json/
 
   fonts:

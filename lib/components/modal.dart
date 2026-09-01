@@ -22,16 +22,7 @@ Future<T?> showAppModal<T>({
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Gap(Spacing.medium),
-              Container(
-                width: 56,
-                height: 4,
-                decoration: BoxDecoration(
-                  color: context.colorScheme.secondary,
-                  borderRadius: BorderRadius.circular(Spacing.large),
-                ),
-              ),
-              Gap(Spacing.normal),
+
               builder(context),
               Gap(context.padding.bottom),
             ],

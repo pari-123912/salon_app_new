@@ -57,6 +57,18 @@ class AppRoutes {
       case SalonDetailScreen.routeName:
         builder = SalonDetailScreen.builder;
         break;
+      case SalonDashboardScreen.routeName:
+        builder = SalonDashboardScreen.builder;
+        break;
+      case SalonHomeScreen.routeName:
+        builder = SalonHomeScreen.builder;
+        break;
+      case WorkingHoursScreen.routeName:
+        builder = WorkingHoursScreen.builder;
+        break;
+      case SalonCalendarScreen.routeName:
+        builder = SalonCalendarScreen.builder;
+        break;
       default:
         return null;
     }
