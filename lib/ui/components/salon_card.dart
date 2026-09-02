@@ -12,7 +12,7 @@ class SalonsCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.all(Spacing.small),
+      padding: EdgeInsets.all(Spacing.medium),
       decoration: BoxDecoration(
         color: context.colorScheme.primaryContainer,
         borderRadius: ShapeBorderRadius.medium,

@@ -15,6 +15,7 @@ class AppInputField extends StatefulWidget {
   final List<TextInputFormatter>? inputFormatters;
   final Iterable<String>? autofillHints;
   final int? maxLines;
+  final int? minLines;
   final int? maxLength;
   final bool? readOnly;
   final bool? enabled;
@@ -40,6 +41,9 @@ class AppInputField extends StatefulWidget {
   final BoxBorder? border;
   final AutovalidateMode? autoValidateMode;
 
+  /// Shows required validation when the field is empty.
+  final bool isRequired;
+
   const AppInputField({
     super.key,
     this.gap,
@@ -53,6 +57,7 @@ class AppInputField extends StatefulWidget {
     this.inputFormatters,
     this.autofillHints,
     this.maxLines,
+    this.minLines,
     this.readOnly,
     this.enabled,
     this.obscureText,
@@ -76,6 +81,7 @@ class AppInputField extends StatefulWidget {
     this.borderColor,
     this.border,
     this.autoValidateMode,
+    this.isRequired = false,
   });
 
   @override
@@ -86,6 +92,7 @@ class _AppInputFieldState extends State<AppInputField> {
   @override
   Widget build(BuildContext context) {
     final borderRadius = widget.borderRadius ?? Spacing.medium;
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -95,79 +102,171 @@ class _AppInputFieldState extends State<AppInputField> {
             child: Text(
               widget.labelText!,
               style:
-                  widget.labelTextStyle ??
-                  context.textTheme.labelMedium?.copyWith(fontSize: 14, fontWeight: FontWeight.w600),
+              widget.labelTextStyle ??
+                  context.textTheme.labelMedium?.copyWith(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                  ),
             ),
           ),
           Gap(widget.gap ?? 6),
         ],
+
         InkWell(
           onTap: (widget.enabled ?? true) ? widget.onTap : null,
           borderRadius: ShapeBorderRadius.small,
           child: TextFormField(
-            obscureText: widget.obscureText ?? false,
             controller: widget.controller,
+
+            obscureText: widget.obscureText ?? false,
+
             style:
-                widget.style ??
+            widget.style ??
                 context.textTheme.labelLarge?.copyWith(
-                  color: (widget.enabled ?? true) ? null : context.colorScheme.onSurfaceVariant,
+                  color: (widget.enabled ?? true)
+                      ? null
+                      : context.colorScheme.onSurfaceVariant,
                   fontWeight: FontWeight.w400,
                 ),
+
             maxLength: widget.maxLength,
-            keyboardType: widget.keyboardType,
-            autofillHints: widget.autofillHints,
-            textInputAction: widget.textInputAction ?? TextInputAction.next,
-            textCapitalization: widget.textCapitalization ?? TextCapitalization.none,
             maxLines: widget.maxLines ?? 1,
-            onFieldSubmitted: widget.onFieldSubmitted,
+            minLines: widget.minLines,
+
+            keyboardType: widget.keyboardType,
+
+            textInputAction:
+            widget.textInputAction ?? TextInputAction.next,
+
+            textCapitalization:
+            widget.textCapitalization ?? TextCapitalization.none,
+
+            autofillHints: widget.autofillHints,
+
             autofocus: widget.autofocus,
-            onTap: widget.onTap,
-            validator: widget.validator,
+
             readOnly: widget.readOnly ?? false,
+
             enabled: widget.enabled,
+
+            onTap: widget.onTap,
+
+            onFieldSubmitted: widget.onFieldSubmitted,
+
             onChanged: (value) {
               widget.onChanged?.call(value);
             },
+
             inputFormatters: widget.inputFormatters,
-            autovalidateMode: widget.autoValidateMode ?? AutovalidateMode.onUserInteraction,
+
+            validator: (value) {
+              if (widget.isRequired &&
+                  (value == null || value.trim().isEmpty)) {
+                return '${widget.labelText ?? 'This field'} is required';
+              }
+
+              return widget.validator?.call(value);
+            },
+
+            autovalidateMode:
+            widget.autoValidateMode ??
+                AutovalidateMode.onUserInteraction,
+
             decoration: InputDecoration(
-              fillColor: widget.fillColor ?? context.colorScheme.onPrimary,
+              fillColor:
+              widget.fillColor ??
+                  context.colorScheme.onPrimary,
+
               filled: true,
+
               hintText: widget.hintText,
+
               hintStyle:
-                  widget.hintStyle ??
-                  context.textTheme.labelMedium?.copyWith(color: context.colorScheme.onSurfaceVariant),
+              widget.hintStyle ??
+                  context.textTheme.labelMedium?.copyWith(
+                    color:
+                    context.colorScheme.onSurfaceVariant,
+                  ),
+
               prefixIcon: widget.prefixIcon,
+
               suffixIcon: widget.suffix,
-              prefixIconConstraints: widget.prefixIconConstraints,
-              suffixIconConstraints: widget.suffixIconConstraints,
-              errorStyle: context.textTheme.labelMedium?.copyWith(color: context.colorScheme.errorContainer),
-              helperStyle: const TextStyle(height: 0, fontSize: 0),
-              counterStyle: const TextStyle(height: 0, fontSize: 0),
+
+              prefixIconConstraints:
+              widget.prefixIconConstraints,
+
+              suffixIconConstraints:
+              widget.suffixIconConstraints,
+
+              errorStyle:
+              context.textTheme.labelMedium?.copyWith(
+                color: context.colorScheme.errorContainer,
+              ),
+
+              helperStyle: const TextStyle(
+                height: 0,
+                fontSize: 0,
+              ),
+
+              counterStyle: const TextStyle(
+                height: 0,
+                fontSize: 0,
+              ),
+
               contentPadding: widget.contentPadding,
+
               border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(borderRadius),
-                borderSide: BorderSide(color: widget.borderColor ?? context.colorScheme.outlineVariant),
+                borderRadius:
+                BorderRadius.circular(borderRadius),
+                borderSide: BorderSide(
+                  color: widget.borderColor ??
+                      context.colorScheme.outlineVariant,
+                ),
               ),
+
               focusedBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(borderRadius),
-                borderSide: BorderSide(color: widget.borderColor ?? context.colorScheme.primary),
+                borderRadius:
+                BorderRadius.circular(borderRadius),
+                borderSide: BorderSide(
+                  color: widget.borderColor ??
+                      context.colorScheme.primary,
+                ),
               ),
+
               enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(borderRadius),
-                borderSide: BorderSide(color: widget.borderColor ?? context.colorScheme.outlineVariant),
+                borderRadius:
+                BorderRadius.circular(borderRadius),
+                borderSide: BorderSide(
+                  color: widget.borderColor ??
+                      context.colorScheme.outlineVariant,
+                ),
               ),
+
               errorBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(borderRadius),
-                borderSide: BorderSide(color: widget.borderColor ?? context.colorScheme.errorContainer),
+                borderRadius:
+                BorderRadius.circular(borderRadius),
+                borderSide: BorderSide(
+                  color: widget.borderColor ??
+                      context.colorScheme.errorContainer,
+                ),
               ),
+
               focusedErrorBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(borderRadius),
-                borderSide: BorderSide(color: widget.borderColor ?? context.colorScheme.errorContainer),
+                borderRadius:
+                BorderRadius.circular(borderRadius),
+                borderSide: BorderSide(
+                  color: widget.borderColor ??
+                      context.colorScheme.errorContainer,
+                ),
               ),
+
               disabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(borderRadius),
-                borderSide: BorderSide(color: widget.borderColor ?? context.colorScheme.outlineVariant),
+                borderRadius:
+                BorderRadius.circular(borderRadius),
+                borderSide: BorderSide(
+                  color: widget.borderColor ??
+                      context.colorScheme.outlineVariant,
+                ),
               ),
             ),
           ),

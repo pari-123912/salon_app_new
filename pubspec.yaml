@@ -97,6 +97,7 @@ flutter:
     - assets/icons/salon_flow/salon_dashboard/
     - assets/icons/salon_flow/salon_home/
     - assets/icons/salon_flow/salon_calendar/
+    - assets/icons/salon_flow/salon_services/
     - assets/json/
 
   fonts:

@@ -1,0 +1,31 @@
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
+import 'package:gap/gap.dart';
+import 'package:provider/provider.dart';
+import 'package:salon_booking_app/components/app_input_field.dart';
+import 'package:salon_booking_app/components/house_of_beauty_app_bar.dart';
+import 'package:salon_booking_app/components/modal.dart';
+import 'package:salon_booking_app/core/core.dart';
+import 'package:salon_booking_app/generated/assets.gen.dart';
+import 'package:salon_booking_app/generated/fonts.gen.dart';
+import 'package:salon_booking_app/resources/resources.dart';
+import 'package:salon_booking_app/ui/components/app_scaffold.dart';
+import 'package:salon_booking_app/ui/components/packages_container.dart';
+import 'package:salon_booking_app/ui/components/rating_card.dart';
+import 'package:salon_booking_app/ui/components/salon_card.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_service/create_package/create_package.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_service/create_service/create_service.dart';
+import 'package:salon_booking_app/ui/salon_flow/salon_service/package_detail/package_detail.dart';
+import 'package:salon_booking_app/utils/common_button.dart';
+
+
+part 'salon_services_provider.dart';
+part 'salon_services_screen.dart';
+part 'components/salon_actions.dart';
+part 'components/service_cell.dart';
+part 'components/service_tab_bar.dart';
+part 'components/package.dart';
+part 'components/services.dart';
+part 'components/disable_bottom_sheet.dart';
+part 'components/delete_bottom_sheet.dart';
+part 'components/edit_service_bottom_sheet.dart';

@@ -314,6 +314,10 @@ class $AssetsIconsSalonFlowGen {
   /// Directory path: assets/icons/salon_flow/salon_home
   $AssetsIconsSalonFlowSalonHomeGen get salonHome =>
       const $AssetsIconsSalonFlowSalonHomeGen();
+
+  /// Directory path: assets/icons/salon_flow/salon_services
+  $AssetsIconsSalonFlowSalonServicesGen get salonServices =>
+      const $AssetsIconsSalonFlowSalonServicesGen();
 }
 
 class $AssetsIconsSalonFlowSalonCalendarGen {
@@ -392,6 +396,46 @@ class $AssetsIconsSalonFlowSalonHomeGen {
 
   /// List of all assets
   List<SvgGenImage> get values => [icBell, icWatch];
+}
+
+class $AssetsIconsSalonFlowSalonServicesGen {
+  const $AssetsIconsSalonFlowSalonServicesGen();
+
+  /// File path: assets/icons/salon_flow/salon_services/ic_checked.svg
+  SvgGenImage get icChecked => const SvgGenImage(
+    'assets/icons/salon_flow/salon_services/ic_checked.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_services/ic_cheked.svg
+  SvgGenImage get icCheked =>
+      const SvgGenImage('assets/icons/salon_flow/salon_services/ic_cheked.svg');
+
+  /// File path: assets/icons/salon_flow/salon_services/ic_delete.svg
+  SvgGenImage get icDelete =>
+      const SvgGenImage('assets/icons/salon_flow/salon_services/ic_delete.svg');
+
+  /// File path: assets/icons/salon_flow/salon_services/ic_eye_slash.svg
+  SvgGenImage get icEyeSlash => const SvgGenImage(
+    'assets/icons/salon_flow/salon_services/ic_eye_slash.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_services/ic_pencil.svg
+  SvgGenImage get icPencil =>
+      const SvgGenImage('assets/icons/salon_flow/salon_services/ic_pencil.svg');
+
+  /// File path: assets/icons/salon_flow/salon_services/ic_scroll.svg
+  SvgGenImage get icScroll =>
+      const SvgGenImage('assets/icons/salon_flow/salon_services/ic_scroll.svg');
+
+  /// List of all assets
+  List<SvgGenImage> get values => [
+    icChecked,
+    icCheked,
+    icDelete,
+    icEyeSlash,
+    icPencil,
+    icScroll,
+  ];
 }
 
 abstract final class Assets {

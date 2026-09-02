@@ -23,7 +23,7 @@ class SalonDashboardScreen extends StatelessWidget {
       SalonHomeScreen.builder(context),
       SalonHomeScreen.builder(context),
       SalonCalendarScreen.builder(context),
-      SalonHomeScreen.builder(context),
+      SalonServicesScreen.builder(context),
       SalonHomeScreen.builder(context),
     ];
 
