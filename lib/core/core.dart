@@ -11,6 +11,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:in_app_update/in_app_update.dart';
+import 'package:salon_booking_app/utils/permission/enums.dart';
 import 'package:upgrader/upgrader.dart';
 
 part 'extensions/build_context_ext.dart';
@@ -21,3 +22,4 @@ part 'helper/alerts_helper.dart';
 part 'helper/loading_handler.dart';
 part 'helper/subscription_helper.dart';
 part 'helper/in_app_update_helper.dart';
+part 'extensions/enum_ext.dart';

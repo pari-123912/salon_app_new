@@ -10,7 +10,7 @@ import 'package:salon_booking_app/generated/assets.gen.dart';
 import 'package:salon_booking_app/generated/fonts.gen.dart';
 import 'package:salon_booking_app/resources/resources.dart';
 import 'package:salon_booking_app/ui/components/app_scaffold.dart';
-import 'package:salon_booking_app/ui/components/packages_container.dart';
+import 'package:salon_booking_app/ui/components/salon_flow_container.dart';
 import 'package:salon_booking_app/ui/components/rating_card.dart';
 import 'package:salon_booking_app/ui/components/salon_card.dart';
 import 'package:salon_booking_app/ui/salon_flow/salon_service/create_package/create_package.dart';

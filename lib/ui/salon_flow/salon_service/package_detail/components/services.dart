@@ -4,7 +4,7 @@ class _Services extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return PackagesContainer(
+    return SalonFlowContainer(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

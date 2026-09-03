@@ -1,0 +1,27 @@
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
+import 'package:gap/gap.dart';
+import 'package:provider/provider.dart';
+import 'package:salon_booking_app/components/components.dart';
+import 'package:salon_booking_app/core/core.dart';
+import 'package:salon_booking_app/generated/assets.gen.dart';
+import 'package:salon_booking_app/generated/fonts.gen.dart';
+import 'package:salon_booking_app/resources/resources.dart';
+import 'package:salon_booking_app/ui/components/app_scaffold.dart';
+import 'package:salon_booking_app/ui/components/salon_flow_container.dart';
+import 'package:salon_booking_app/utils/common_button.dart';
+import 'package:salon_booking_app/utils/enum.dart';
+import 'package:salon_booking_app/utils/network_image_builder.dart';
+import 'package:salon_booking_app/utils/permission/enums.dart';
+
+part 'booking_detail_screen.dart';
+part 'booking_detail_provider.dart';
+part 'components/profile_cell.dart';
+part 'components/service.dart';
+part 'components/bottom_sheet.dart';
+part 'components/appointment.dart';
+part 'components/total_coast.dart';
+part 'components/location_cell.dart';
+part 'components/reject_bottom_sheet.dart';
+part 'components/optional_rejection.dart';
+part 'components/cancellation_dead_line.dart';

@@ -2,10 +2,10 @@ import 'package:flutter/cupertino.dart';
 import 'package:salon_booking_app/core/core.dart';
 import 'package:salon_booking_app/resources/resources.dart';
 
-class PackagesContainer extends StatelessWidget {
+class SalonFlowContainer extends StatelessWidget {
   final Widget child;
 
-  const PackagesContainer({super.key, required this.child});
+  const SalonFlowContainer({super.key, required this.child});
 
   @override
   Widget build(BuildContext context) {
@@ -18,9 +18,9 @@ class PackagesContainer extends StatelessWidget {
         boxShadow: [
           BoxShadow(
             offset: Offset(0, 1),
-            blurRadius: Spacing.small,
+            blurRadius: Spacing.medium,
             spreadRadius: 0,
-            color: context.colorScheme.shadow.withColorOpacity(.10),
+            color: context.colorScheme.shadow.withColorOpacity(.12),
           ),
           BoxShadow(
             offset: Offset(0, 1),

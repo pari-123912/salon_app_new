@@ -1,6 +1,6 @@
 part of 'working_hours.dart';
-final class WorkingHoursProvider extends BaseProvider{
-  WorkingHoursProvider({required super.context});
+final class _WorkingHoursProvider extends BaseProvider{
+  _WorkingHoursProvider({required super.context});
   ServiceDuration? selectedDuration;
 
   void selectDuration(ServiceDuration duration) {

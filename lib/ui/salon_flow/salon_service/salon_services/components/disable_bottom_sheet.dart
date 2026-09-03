@@ -1,14 +1,13 @@
 part of '../salon_services.dart';
+
 class _DisableBottomSheet extends StatelessWidget {
   const _DisableBottomSheet();
 
-  static Future<T?> show<T>({
-    required BuildContext context,
-  }) {
+  static Future<T?> show<T>({required BuildContext context}) {
     return showAppModal<T>(
       context: context,
       builder: (context) {
-        return  _DisableBottomSheet();
+        return _DisableBottomSheet();
       },
     );
   }
@@ -24,6 +23,14 @@ class _DisableBottomSheet extends StatelessWidget {
           topLeft: RadiusValues.large,
           topRight: RadiusValues.large,
         ),
+          boxShadow: [
+            BoxShadow(
+                offset: Offset(2, 4),
+                blurRadius: Spacing.normal,
+                spreadRadius: 0,
+                color: context.colorScheme.shadow.withColorOpacity(.14)
+            )
+          ]
       ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -31,7 +38,9 @@ class _DisableBottomSheet extends StatelessWidget {
 
         children: [
           Padding(
-            padding: EdgeInsets.symmetric(horizontal:Spacing.normal)+EdgeInsets.only(top: Spacing.normal),
+            padding:
+                EdgeInsets.symmetric(horizontal: Spacing.normal) +
+                EdgeInsets.only(top: Spacing.normal),
             child: Row(
               children: [
                 Expanded(
@@ -44,9 +53,9 @@ class _DisableBottomSheet extends StatelessWidget {
                     ),
                   ),
                 ),
-                IconButton(
-                  onPressed: context.navigator.pop,
-                  icon: Icon(
+                CommonButton.cupertino(
+                  onTap: context.navigator.pop,
+                  child: Icon(
                     Icons.close,
                     color: context.colorScheme.onSurfaceVariant,
                   ),
@@ -54,20 +63,18 @@ class _DisableBottomSheet extends StatelessWidget {
               ],
             ),
           ),
-
+          Gap(Spacing.medium),
           Padding(
-            padding: EdgeInsets.symmetric(horizontal:Spacing.normal),
+            padding: EdgeInsets.symmetric(horizontal: Spacing.normal),
             child: Text(
               "Disabling this service hides it from customers immediately. "
-                  "Existing bookings are not affected.",
+              "Existing bookings are not affected.",
               style: context.textTheme.labelMedium?.copyWith(
                 color: context.colorScheme.onSurfaceVariant,
                 fontWeight: FontWeight.w400,
               ),
             ),
           ),
-
-
 
           Padding(
             padding: EdgeInsets.all(Spacing.normal),
@@ -112,8 +119,9 @@ class _DisableBottomSheet extends StatelessWidget {
                           horizontal: Spacing.medium,
                         ),
                         decoration: BoxDecoration(
-                          color: context.statusColor.success
-                              .withColorOpacity(.10),
+                          color: context.statusColor.success.withColorOpacity(
+                            .10,
+                          ),
                           borderRadius: ShapeBorderRadius.large,
                         ),
                         child: Text(
@@ -131,7 +139,7 @@ class _DisableBottomSheet extends StatelessWidget {
 
                   Text(
                     "Fresh haircut tailored to your preferred length\n"
-                        "and style.",
+                    "and style.",
                     style: context.textTheme.labelSmall?.copyWith(
                       color: context.colorScheme.onSurfaceVariant,
                       fontWeight: FontWeight.w400,
@@ -152,25 +160,22 @@ class _DisableBottomSheet extends StatelessWidget {
             ),
           ),
 
-
           Container(
             padding: EdgeInsets.all(Spacing.normal),
             decoration: BoxDecoration(
               color: context.colorScheme.primaryContainer,
             ),
             child: FilledButton(
-              style: FilledButton.styleFrom(
-                fixedSize: Size(context.width, 48),
-              ),
+              style: FilledButton.styleFrom(fixedSize: Size(context.width, 48)),
               onPressed: () {
                 context.navigator.pop();
               },
               child: Text(
                 "Disable Service",
                 style: context.textTheme.titleLarge?.copyWith(
-                    color: context.colorScheme.onPrimary,
-                    fontWeight: FontWeight.w500,
-                    fontFamily: FontFamily.figtree
+                  color: context.colorScheme.onPrimary,
+                  fontWeight: FontWeight.w500,
+                  fontFamily: FontFamily.figtree,
                 ),
               ),
             ),

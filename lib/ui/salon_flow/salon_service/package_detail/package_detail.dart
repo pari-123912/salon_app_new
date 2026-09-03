@@ -8,7 +8,7 @@ import 'package:salon_booking_app/generated/assets.gen.dart';
 import 'package:salon_booking_app/generated/fonts.gen.dart';
 import 'package:salon_booking_app/resources/resources.dart';
 import 'package:salon_booking_app/ui/components/app_scaffold.dart';
-import 'package:salon_booking_app/ui/components/packages_container.dart';
+import 'package:salon_booking_app/ui/components/salon_flow_container.dart';
 
 part 'package_detail_provider.dart';
 

@@ -90,6 +90,7 @@ flutter:
   assets:
     - assets/animation/
     - assets/images/
+    - assets/images/salon_booking/
     - assets/icons/auth/
     - assets/icons/home/
     - assets/icons/discover/
@@ -98,6 +99,7 @@ flutter:
     - assets/icons/salon_flow/salon_home/
     - assets/icons/salon_flow/salon_calendar/
     - assets/icons/salon_flow/salon_services/
+    - assets/icons/salon_flow/salon_bookings/
     - assets/json/
 
   fonts:

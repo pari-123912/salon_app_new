@@ -24,6 +24,14 @@ class _DeleteBottomSheet extends StatelessWidget {
           topLeft: RadiusValues.large,
           topRight: RadiusValues.large,
         ),
+          boxShadow: [
+            BoxShadow(
+                offset: Offset(2, 4),
+                blurRadius: Spacing.normal,
+                spreadRadius: 0,
+                color: context.colorScheme.shadow.withColorOpacity(.14)
+            )
+          ]
       ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -43,9 +51,9 @@ class _DeleteBottomSheet extends StatelessWidget {
                     ),
                   ),
                 ),
-                IconButton(
-                  onPressed: context.navigator.pop,
-                  icon: Icon(
+                CommonButton.cupertino(
+                  onTap: context.navigator.pop,
+                  child: Icon(
                     Icons.close,
                     color: context.colorScheme.onSurfaceVariant,
                   ),
@@ -53,7 +61,7 @@ class _DeleteBottomSheet extends StatelessWidget {
               ],
             ),
           ),
-
+Gap(Spacing.medium),
           Padding(
             padding: EdgeInsets.symmetric(horizontal:Spacing.normal),
             child: Text(

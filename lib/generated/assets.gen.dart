@@ -56,6 +56,10 @@ class $AssetsImagesGen {
   /// File path: assets/images/im_logo.png
   AssetGenImage get imLogo => const AssetGenImage('assets/images/im_logo.png');
 
+  /// Directory path: assets/images/salon_booking
+  $AssetsImagesSalonBookingGen get salonBooking =>
+      const $AssetsImagesSalonBookingGen();
+
   /// List of all assets
   List<AssetGenImage> get values => [imLocation, imLogo];
 }
@@ -303,6 +307,10 @@ class $AssetsIconsSalonDetailGen {
 class $AssetsIconsSalonFlowGen {
   const $AssetsIconsSalonFlowGen();
 
+  /// Directory path: assets/icons/salon_flow/salon_bookings
+  $AssetsIconsSalonFlowSalonBookingsGen get salonBookings =>
+      const $AssetsIconsSalonFlowSalonBookingsGen();
+
   /// Directory path: assets/icons/salon_flow/salon_calendar
   $AssetsIconsSalonFlowSalonCalendarGen get salonCalendar =>
       const $AssetsIconsSalonFlowSalonCalendarGen();
@@ -318,6 +326,42 @@ class $AssetsIconsSalonFlowGen {
   /// Directory path: assets/icons/salon_flow/salon_services
   $AssetsIconsSalonFlowSalonServicesGen get salonServices =>
       const $AssetsIconsSalonFlowSalonServicesGen();
+}
+
+class $AssetsImagesSalonBookingGen {
+  const $AssetsImagesSalonBookingGen();
+
+  /// File path: assets/images/salon_booking/img_map.png
+  AssetGenImage get imgMap =>
+      const AssetGenImage('assets/images/salon_booking/img_map.png');
+
+  /// List of all assets
+  List<AssetGenImage> get values => [imgMap];
+}
+
+class $AssetsIconsSalonFlowSalonBookingsGen {
+  const $AssetsIconsSalonFlowSalonBookingsGen();
+
+  /// File path: assets/icons/salon_flow/salon_bookings/ic_alert.svg
+  SvgGenImage get icAlert =>
+      const SvgGenImage('assets/icons/salon_flow/salon_bookings/ic_alert.svg');
+
+  /// File path: assets/icons/salon_flow/salon_bookings/ic_chevron.svg
+  SvgGenImage get icChevron => const SvgGenImage(
+    'assets/icons/salon_flow/salon_bookings/ic_chevron.svg',
+  );
+
+  /// File path: assets/icons/salon_flow/salon_bookings/ic_filter.svg
+  SvgGenImage get icFilter =>
+      const SvgGenImage('assets/icons/salon_flow/salon_bookings/ic_filter.svg');
+
+  /// File path: assets/icons/salon_flow/salon_bookings/ic_security.svg
+  SvgGenImage get icSecurity => const SvgGenImage(
+    'assets/icons/salon_flow/salon_bookings/ic_security.svg',
+  );
+
+  /// List of all assets
+  List<SvgGenImage> get values => [icAlert, icChevron, icFilter, icSecurity];
 }
 
 class $AssetsIconsSalonFlowSalonCalendarGen {

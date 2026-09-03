@@ -80,6 +80,15 @@ class AppRoutes {
       case PackageDetailScreen.routeName:
         builder = PackageDetailScreen.builder;
         break;
+      case SalonBookingsScreen.routeName:
+        builder = SalonBookingsScreen.builder;
+        break;
+      case BookingDetailScreen.routeName:
+        builder = BookingDetailScreen.builder;
+        break;
+      case SalonEarningsScreen.routeName:
+        builder = SalonEarningsScreen.builder;
+        break;
       default:
         return null;
     }

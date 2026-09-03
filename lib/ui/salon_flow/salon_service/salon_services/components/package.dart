@@ -26,7 +26,7 @@ class _PackageCell extends StatelessWidget {
       onTap: () {
         context.navigator.pushNamed(PackageDetailScreen.routeName);
       },
-      child: PackagesContainer(
+      child: SalonFlowContainer(
         child: Row(
           children: [
             Expanded(

@@ -7,7 +7,7 @@ class WorkingHoursScreen extends StatelessWidget {
 
   static Widget builder(BuildContext context) {
     return ChangeNotifierProvider(
-      create: (context) => WorkingHoursProvider(context: context),
+      create: (context) => _WorkingHoursProvider(context: context),
       child: WorkingHoursScreen(),
     );
   }

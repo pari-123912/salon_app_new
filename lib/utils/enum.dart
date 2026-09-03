@@ -1,5 +1,11 @@
+enum OtpType { verifyEmail, forgotPassword }
 
+enum UserType { customer, salon }
 
-enum OtpType {verifyEmail,forgotPassword}
+enum BookingStatus { upcoming, completed, cancelled }
 
-enum UserType {customer, salon}
+enum RejectBooking {
+  scheduleConflict,
+  notAvailableForThisService,
+  otherReason,
+}

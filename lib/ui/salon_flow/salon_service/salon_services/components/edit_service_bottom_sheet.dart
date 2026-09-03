@@ -25,6 +25,14 @@ class _EditServiceBottomSheet extends StatelessWidget {
             topLeft: RadiusValues.large,
             topRight: RadiusValues.large,
           ),
+            boxShadow: [
+              BoxShadow(
+                  offset: Offset(2, 4),
+                  blurRadius: Spacing.normal,
+                  spreadRadius: 0,
+                  color: context.colorScheme.shadow.withColorOpacity(.14)
+              )
+            ]
         ),
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -47,9 +55,9 @@ class _EditServiceBottomSheet extends StatelessWidget {
                       ),
                     ),
                   ),
-                  IconButton(
-                    onPressed: context.navigator.pop,
-                    icon: Icon(
+                  CommonButton.cupertino(
+                    onTap: context.navigator.pop,
+                    child: Icon(
                       Icons.close,
                       color: context.colorScheme.onSurfaceVariant,
                     ),
@@ -57,7 +65,7 @@ class _EditServiceBottomSheet extends StatelessWidget {
                 ],
               ),
             ),
-
+            Gap(Spacing.medium),
             Padding(
               padding: EdgeInsets.symmetric(horizontal: Spacing.normal),
               child: Text(
@@ -97,7 +105,8 @@ class _EditServiceBottomSheet extends StatelessWidget {
                           textInputAction: TextInputAction.next,
                           suffix: Padding(
                             padding: const EdgeInsets.all(Spacing.normal),
-                            child: Assets.icons.salonFlow.salonServices.icScroll.svg(),
+                            child: Assets.icons.salonFlow.salonServices.icScroll
+                                .svg(),
                           ),
                         ),
                       ),
@@ -117,8 +126,7 @@ class _EditServiceBottomSheet extends StatelessWidget {
             ),
 
             Container(
-              padding:
-                  EdgeInsets.all(Spacing.normal) ,
+              padding: EdgeInsets.all(Spacing.normal),
               decoration: BoxDecoration(
                 color: context.colorScheme.primaryContainer,
               ),
@@ -132,9 +140,9 @@ class _EditServiceBottomSheet extends StatelessWidget {
                 child: Text(
                   "Save Changes ",
                   style: context.textTheme.titleLarge?.copyWith(
-                      color: context.colorScheme.onPrimary,
-                      fontWeight: FontWeight.w500,
-                      fontFamily: FontFamily.figtree
+                    color: context.colorScheme.onPrimary,
+                    fontWeight: FontWeight.w500,
+                    fontFamily: FontFamily.figtree,
                   ),
                 ),
               ),

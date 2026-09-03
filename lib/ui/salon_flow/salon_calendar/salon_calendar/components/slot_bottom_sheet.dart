@@ -13,7 +13,7 @@ class _SlotBottomSheet extends StatelessWidget {
       context: context,
       builder: (context) {
         return ChangeNotifierProvider(
-          create: (context) => SlotBottomSheetProvider(context: context),
+          create: (context) => _SlotBottomSheetProvider(context: context),
           child: _SlotBottomSheet(selectedDate: selectedDate),
         );
       },
@@ -22,11 +22,11 @@ class _SlotBottomSheet extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final selectedPlan = context.select<SlotBottomSheetProvider, String?>(
+    final selectedPlan = context.select<_SlotBottomSheetProvider, String?>(
       (provider) => provider.selectedPlan,
     );
-    final provider = context.read<SlotBottomSheetProvider>();
-    final selectedSlot = context.select<SlotBottomSheetProvider, String?>(
+    final provider = context.read<_SlotBottomSheetProvider>();
+    final selectedSlot = context.select<_SlotBottomSheetProvider, String?>(
       (provider) => provider.selectedSlot,
     );
     final formattedDate = selectedDate != null
@@ -42,6 +42,14 @@ class _SlotBottomSheet extends StatelessWidget {
           topLeft: RadiusValues.large,
           topRight: RadiusValues.large,
         ),
+          boxShadow: [
+            BoxShadow(
+                offset: Offset(2, 4),
+                blurRadius: Spacing.normal,
+                spreadRadius: 0,
+                color: context.colorScheme.shadow.withColorOpacity(.14)
+            )
+          ]
       ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -58,16 +66,16 @@ class _SlotBottomSheet extends StatelessWidget {
                   ),
                 ),
               ),
-              IconButton(
-                onPressed: context.navigator.pop,
-                icon: Icon(
+              CommonButton.cupertino(
+                onTap: context.navigator.pop,
+                child: Icon(
                   Icons.close,
                   color: context.colorScheme.onSurfaceVariant,
                 ),
               ),
             ],
           ),
-
+          Gap(Spacing.medium),
           Align(
             alignment: Alignment.centerLeft,
             child: Text(
@@ -161,7 +169,9 @@ class _SlotBottomSheet extends StatelessWidget {
 
           FilledButton(
             style: FilledButton.styleFrom(fixedSize: Size(context.width, 48)),
-            onPressed: () {context.navigator.pop();},
+            onPressed: () {
+              context.navigator.pop();
+            },
             child: Text(
               "Continue",
               style: context.textTheme.bodyLarge?.copyWith(
@@ -176,8 +186,8 @@ class _SlotBottomSheet extends StatelessWidget {
   }
 }
 
-final class SlotBottomSheetProvider extends BaseProvider {
-  SlotBottomSheetProvider({required super.context});
+final class _SlotBottomSheetProvider extends BaseProvider {
+  _SlotBottomSheetProvider({required super.context});
 
   String? selectedPlan;
   String? selectedSlot;

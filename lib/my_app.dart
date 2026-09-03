@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:salon_booking_app/resources/resources.dart';
 import 'package:salon_booking_app/routes/routes.dart';
+import 'package:salon_booking_app/utils/common_button.dart';
 import 'package:salon_booking_app/utils/common_functions.dart';
 
 class MyApp extends StatelessWidget {
@@ -9,7 +10,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppRoutes appRoutes = AppRoutes();
-    return GestureDetector(
+    return CommonButton.cupertino(
       onTap: CommonFunctions.closeKeyboard,
       child: MaterialApp(
         builder: (context, child) {

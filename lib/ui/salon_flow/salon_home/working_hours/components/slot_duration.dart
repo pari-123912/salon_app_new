@@ -4,7 +4,7 @@ class _SlotDuration extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final provider = context.read<WorkingHoursProvider>();
+    final provider = context.read<_WorkingHoursProvider>();
 
     return Container(
       padding: EdgeInsets.all(Spacing.normal),
@@ -54,7 +54,7 @@ class _SlotDuration extends StatelessWidget {
 
               return HouseOfBeautyChip(
                 text: text,
-                isSelected: context.select<WorkingHoursProvider, bool>(
+                isSelected: context.select<_WorkingHoursProvider, bool>(
                       (value) => value.selectedDuration == duration,
                 ),
                 onTap: () {

@@ -21,7 +21,7 @@ class SalonDashboardScreen extends StatelessWidget {
 
     final pages = [
       SalonHomeScreen.builder(context),
-      SalonHomeScreen.builder(context),
+      SalonBookingsScreen.builder(context),
       SalonCalendarScreen.builder(context),
       SalonServicesScreen.builder(context),
       SalonHomeScreen.builder(context),

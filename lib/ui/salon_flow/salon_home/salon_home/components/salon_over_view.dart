@@ -1,10 +1,11 @@
 part of '../salon_home.dart';
+
 class _SalonOverView extends StatelessWidget {
   const _SalonOverView({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return  Container(
+    return Container(
       padding: EdgeInsets.all(Spacing.medium),
       decoration: BoxDecoration(
         color: context.colorScheme.primaryContainer,
@@ -12,9 +13,20 @@ class _SalonOverView extends StatelessWidget {
       ),
       child: Row(
         children: [
-          _SalonOverViewCell(title: "14", subtitle: "Bookings"),
+          _SalonOverViewCell(
+            title: "14",
+            subtitle: "Bookings",
+          ),
           Gap(Spacing.small),
-          _SalonOverViewCell(title: "AED 120.00", subtitle: "Revenue"),
+          _SalonOverViewCell(
+            title: "AED 120.00",
+            subtitle: "Revenue",
+            onTap: () {
+              context.navigator.pushNamed(
+                SalonEarningsScreen.routeName,
+              );
+            },
+          ),
           Gap(Spacing.small),
           _SalonOverViewCell(
             title: "5",
@@ -26,4 +38,3 @@ class _SalonOverView extends StatelessWidget {
     );
   }
 }
-
