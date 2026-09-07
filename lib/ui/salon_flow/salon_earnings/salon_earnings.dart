@@ -1,9 +1,20 @@
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
+import 'package:gap/gap.dart';
 import 'package:provider/provider.dart';
 import 'package:salon_booking_app/components/components.dart';
 import 'package:salon_booking_app/core/core.dart';
+import 'package:salon_booking_app/generated/assets.gen.dart';
 import 'package:salon_booking_app/resources/resources.dart';
 import 'package:salon_booking_app/ui/components/app_scaffold.dart';
+import 'package:salon_booking_app/ui/components/salon_flow_container.dart';
+import 'package:salon_booking_app/utils/enum.dart';
+import 'package:salon_booking_app/utils/network_image_builder.dart';
 
 part 'salon_earnings_provider.dart';
 part 'salon_earnings_screen.dart';
+part 'components/total_earnings.dart';
+part 'components/with_draw_cell.dart';
+part 'components/pending_earnings.dart';
+part 'components/transaction_history.dart';
+part 'components/with_draw_balance_info.dart';

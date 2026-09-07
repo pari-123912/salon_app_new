@@ -11,6 +11,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:in_app_update/in_app_update.dart';
+import 'package:salon_booking_app/utils/enum.dart';
 import 'package:salon_booking_app/utils/permission/enums.dart';
 import 'package:upgrader/upgrader.dart';
 

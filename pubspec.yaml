@@ -100,6 +100,7 @@ flutter:
     - assets/icons/salon_flow/salon_calendar/
     - assets/icons/salon_flow/salon_services/
     - assets/icons/salon_flow/salon_bookings/
+    - assets/icons/salon_flow/salon_earnings/
     - assets/json/
 
   fonts:

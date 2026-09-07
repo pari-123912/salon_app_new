@@ -319,6 +319,10 @@ class $AssetsIconsSalonFlowGen {
   $AssetsIconsSalonFlowSalonDashboardGen get salonDashboard =>
       const $AssetsIconsSalonFlowSalonDashboardGen();
 
+  /// Directory path: assets/icons/salon_flow/salon_earnings
+  $AssetsIconsSalonFlowSalonEarningsGen get salonEarnings =>
+      const $AssetsIconsSalonFlowSalonEarningsGen();
+
   /// Directory path: assets/icons/salon_flow/salon_home
   $AssetsIconsSalonFlowSalonHomeGen get salonHome =>
       const $AssetsIconsSalonFlowSalonHomeGen();
@@ -425,6 +429,18 @@ class $AssetsIconsSalonFlowSalonDashboardGen {
     icMagnifyingGlass,
     icMagnifyingGlassSelected,
   ];
+}
+
+class $AssetsIconsSalonFlowSalonEarningsGen {
+  const $AssetsIconsSalonFlowSalonEarningsGen();
+
+  /// File path: assets/icons/salon_flow/salon_earnings/ic_withdraw.svg
+  SvgGenImage get icWithdraw => const SvgGenImage(
+    'assets/icons/salon_flow/salon_earnings/ic_withdraw.svg',
+  );
+
+  /// List of all assets
+  List<SvgGenImage> get values => [icWithdraw];
 }
 
 class $AssetsIconsSalonFlowSalonHomeGen {

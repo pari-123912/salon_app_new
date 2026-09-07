@@ -9,3 +9,9 @@ enum RejectBooking {
   notAvailableForThisService,
   otherReason,
 }
+
+
+enum TransactionHistory{
+  pending,
+  available
+}

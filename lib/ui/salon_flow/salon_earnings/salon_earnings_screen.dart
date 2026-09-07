@@ -14,7 +14,10 @@ class SalonEarningsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AppScaffold(body: _Body(),appBar: HouseOfBeautyAppBar(title:"Earnings & wallet"),);
+    return AppScaffold(
+      body: _Body(),
+      appBar: HouseOfBeautyAppBar(title: "Earnings & wallet"),
+    );
   }
 }
 
@@ -23,10 +26,24 @@ class _Body extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Padding(padding: EdgeInsets.all(Spacing.normal),child: Column(
-      children: [
-
-      ],
-    ),);
+    return SingleChildScrollView(
+      padding: EdgeInsets.only(bottom: context.padding.bottom + Spacing.normal),
+      child: Column(
+        spacing: Spacing.normal,
+        children: [
+          _WithDrawCell(),
+          _TotalEarnings(),
+          _PendingEarnings(),
+          _TransactionHistory(),
+        ],
+      ),
+    );
   }
 }
+
+
+
+
+
+
+
